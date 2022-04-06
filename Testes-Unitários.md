@@ -1,5 +1,3 @@
-## Testes Unitários
-
 ### As três dimensões de qualidade
 
 - Confiança: Resistência a falhas, um programa que não quebra com qualquer erro.
