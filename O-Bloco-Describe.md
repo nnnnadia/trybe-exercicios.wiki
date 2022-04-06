@@ -10,4 +10,4 @@ A função `it` é um alias da função `test`. O que determina o uso de cada um
 
 #### [:arrow_left: Expect e Matchers](./Expect-e-Matchers)
 
-#### [:date: Voltar para o dia 7.3](./Anotações-e-Referências#bloco-7-introdução-à-javascript-es6-e-testes-unitários)
+#### [:date: Voltar para o dia 7.3](./home#bloco-7-introdução-à-javascript-es6-e-testes-unitários)
