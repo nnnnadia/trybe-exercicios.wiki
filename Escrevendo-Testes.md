@@ -34,6 +34,6 @@ test('sums two values', () => {
 
 ##
 
-#### [:arrow_left: Introdução ao Jest](./Introdução-ao-Jest) | [Expect e Matchers :arrow_right:](./expect-e-matchers.md#expect-e-matchers)
+#### [:arrow_left: Introdução ao Jest](./Introdução-ao-Jest) | [Expect e Matchers :arrow_right:](./Expect-e-Matchers)
 
 #### [:date: Voltar para o dia 7.3](./home#bloco-7-introdução-à-javascript-es6-e-testes-unitários)
