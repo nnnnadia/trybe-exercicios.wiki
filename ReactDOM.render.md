@@ -35,6 +35,6 @@ E [:page_facing_up:](https://reactjs.org/docs/react-dom.html#legacy-reference):p
 
 ##
 
-#### [:arrow_left: JSX](./JSX) | [ :arrow_right:](./)
+#### [:arrow_left: JSX](./JSX) | [Classes e React :arrow_right:](./Classes-e-React)
 
 #### [:rocket: Voltar](./home#bloco-10-introdução-à-react)
