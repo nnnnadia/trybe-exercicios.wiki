@@ -1,5 +1,3 @@
-# Anotações e Referências
-
 ## Fundamentos do Desenvolvimento Web :heavy_check_mark:
 
 #### Bloco 1: Unix & Bash
