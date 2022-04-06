@@ -26,4 +26,4 @@ Confira mais detalhes [:page_facing_up:](https://jestjs.io/docs/expect):point_le
 
 #### [:arrow_left: Escrevendo Testes](./Escrevendo-Testes) | [O Bloco Describe :arrow_right:](./O-Bloco-Describe)
 
-#### [:date: Voltar para o dia 7.3](./home#bloco-7-introdução-à-javascript-es6-e-testes-unitários)
+#### [:date: Voltar para o dia 7.3](./Anotações-e-Referências#bloco-7-introdução-à-javascript-es6-e-testes-unitários)
