@@ -12,7 +12,3 @@ Como definido no Course da Trybe:
 Um teste unitário age sobre uma unidade funcional. O objetivo é prever e então prevenir possíveis erros que podem ser causadas por alterações do que é *esperado*.
 
 ##
-
-#### [Testando em Pequenos Passos :arrow_right:](./testando-em-pequenos-passos.md#testando-em-pequenos-passos)
-
-#### [:date: Voltar para o dia 7.3](../#73-javascript-es6---fluxos-de-exceção-e-objetos)
