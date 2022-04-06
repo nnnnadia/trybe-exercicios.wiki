@@ -16,4 +16,4 @@ assert.strictEqual(50, 70); // AssertionError: 50 !== 70
 
 #### [:arrow_left: Testando em Pequenos Passos](./Testando-em-Pequenos-Passos) | [Introdução ao Jest :arrow_right:](./Introdução-ao-Jest)
 
-#### [:date: Voltar para o dia 7.3](./home#bloco-7-introdução-à-javascript-es6-e-testes-unitários)
+#### [:date: Voltar para o dia 7.3](./Anotações-e-Referências#bloco-7-introdução-à-javascript-es6-e-testes-unitários)
