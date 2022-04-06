@@ -37,6 +37,6 @@ const element = <img src={user.avatarUrl}></img>;
 
 ##
 
-#### [:arrow_left: Gerenciador de Pacotes](./Gerenciador-de-Pacotes) | [ReactDOM.render :arrow_right:](./reactdom-render.md#reactdomrender)
+#### [:arrow_left: Gerenciador de Pacotes](./Gerenciador-de-Pacotes) | [ReactDOM.render :arrow_right:](./ReactDOM.render)
 
-#### [:date: Voltar para o dia 10.1](../#101-hello-world-no-react)
+#### [:rocket: Voltar](./home#bloco-10-introdução-à-react)
