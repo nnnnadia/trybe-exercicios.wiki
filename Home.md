@@ -1,3 +1,8 @@
+<!--
+<details>
+<summary>  </summary>
+</details>
+-->
 # Anotações, Exercícios e Referências
 
 ## Fundamentos do Desenvolvimento Web :heavy_check_mark:
@@ -57,8 +62,12 @@
 
 #### Bloco 7: Introdução à JavaScript ES6 e Testes Unitários
 
-<summary> 7.1: _JavaScript ES6 - let, const, arrow functions e template literals_
-<summary> 7.2: _JavaScript ES6 - Fluxo de exceção e Objetos_
+<details>
+<summary> 7.1: JavaScript ES6 - let, const, arrow functions e template literals </summary>
+</details>
+<details>
+<summary> 7.2: JavaScript ES6 - Fluxo de exceção e Objetos </summary>
+</details>
 <details>
 <summary> 7.3 JavaScript ES6 - Primeiros passos em Jest </summary>
 
@@ -123,6 +132,37 @@
 ## Desenvolvimento Front-End :white_check_mark:
 
 #### Bloco 10: Introdução à React
+
+<details>
+<summary> 10.1: 'Hello, world!' no React! </summary>
+
+##
+
+#### 1) [Gerenciador de Pacotes](Z-conteudo-recursos/gerenciador-pacotes.md#gerenciador-de-pacotes)
+- Node Package Manager
+- Criando um app React
+- Observação: Instalando o NVM
+
+#### 2) [JSX](Z-conteudo-recursos/jsx.md#jsx)
+- Javascript Syntax Extension
+- Exercícios
+
+#### 3) [ReactDOM.render](Z-conteudo-recursos/reactdom-render.md#reactdomrender)
+- Renderizando um elemento
+- Sintaxe
+
+#### 4) Recursos Externos
+
+##### Documentações
+- [npm Docs](https://docs.npmjs.com/)
+- [React Docs](https://reactjs.org/docs/getting-started.html)
+
+##### Referências
+- [Trybe](https://www.betrybe.com/)
+
+##
+
+</details>
 
 - [ ] 10.1: _['Hello, world!' no React!](modulo2-front-end/bloco10-introducao-react/dia10-1#101-hello-world-no-react)_ 
 - [ ] 10.2: _Componentes React_
