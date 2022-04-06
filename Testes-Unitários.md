@@ -15,4 +15,4 @@ Um teste unitário age sobre uma unidade funcional. O objetivo é prever e entã
 
 #### [Testando em Pequenos Passos :arrow_right:](./Testando-em-Pequenos-Passos)
 
-#### [:date: Voltar para o dia 7.3](./home#bloco-7-introdução-à-javascript-es6-e-testes-unitários)
+#### [:date: Voltar para o dia 7.3](./Anotações-e-Referências#bloco-7-introdução-à-javascript-es6-e-testes-unitários)
