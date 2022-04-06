@@ -48,6 +48,6 @@ node_modules
 
 ##
 
-#### [:arrow_left: NodeJS Assert](./NodeJS-Assert) | [Escrevendo Testes :arrow_right:](./)
+#### [:arrow_left: NodeJS Assert](./NodeJS-Assert) | [Escrevendo Testes :arrow_right:](./Escrevendo-Testes)
 
 #### [:date: Voltar para o dia 7.3](./home#bloco-7-introdução-à-javascript-es6-e-testes-unitários)
