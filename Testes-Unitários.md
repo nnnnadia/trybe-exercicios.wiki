@@ -10,3 +10,9 @@ Como definido no Course da Trybe:
 > "(...) entende-se como **unidade funcional** qualquer porção de código que, através de algum estímulo, seja capaz de gerar um comportamento esperado."
 
 Um teste unitário age sobre uma unidade funcional. O objetivo é prever e então prevenir possíveis erros que podem ser causadas por alterações do que é *esperado*.
+
+##
+
+#### [Testando em Pequenos Passos :arrow_right:](./Testando-em-Pequenos-Passos)
+
+#### [:date: Voltar para o dia 7.3](./home#bloco-7-introdução-à-javascript-es6-e-testes-unitários)
