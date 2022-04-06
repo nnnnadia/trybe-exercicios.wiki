@@ -138,20 +138,23 @@
 
 ##
 
-#### 1) [Gerenciador de Pacotes](Z-conteudo-recursos/gerenciador-pacotes.md#gerenciador-de-pacotes)
+#### 1) [Gerenciador de Pacotes](./Gerenciador-de-Pacotes)
 - Node Package Manager
 - Criando um app React
 - Observação: Instalando o NVM
 
-#### 2) [JSX](Z-conteudo-recursos/jsx.md#jsx)
+#### 2) [JSX](./JSX)
 - Javascript Syntax Extension
 - Exercícios
 
-#### 3) [ReactDOM.render](Z-conteudo-recursos/reactdom-render.md#reactdomrender)
+#### 3) [ReactDOM.render](./ReactDOM.render)
 - Renderizando um elemento
 - Sintaxe
 
-#### 4) Recursos Externos
+#### 4) [Classes e React](./Classes-e-React)
+- Exercícios
+
+#### 5) Recursos Externos
 
 ##### Documentações
 - [npm Docs](https://docs.npmjs.com/)
