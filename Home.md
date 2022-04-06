@@ -64,7 +64,7 @@
 
 ##
 
-#### 1) [Testes Unitários](Z-conteudo-recursos/testes-unitarios.md#testes-unitários)
+#### 1) [Testes Unitários](./Testes-Unitários)
   - As três dimensões de qualidade
   - Testes unitários
 
