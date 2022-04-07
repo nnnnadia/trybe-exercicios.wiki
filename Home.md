@@ -167,7 +167,6 @@
 
 </details>
 
-- [ ] 10.1: _['Hello, world!' no React!](modulo2-front-end/bloco10-introducao-react/dia10-1#101-hello-world-no-react)_ 
 - [ ] 10.2: _Componentes React_
 - [ ] 10.3: _Projeto - Sistema Solar_
 
