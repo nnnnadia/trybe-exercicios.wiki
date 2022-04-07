@@ -199,6 +199,20 @@
 
 <details>
 <summary> 8.4: JavaScript ES6 - Higher Order Functions - reduce </summary>
+
+##
+
+### 1) [Array.reduce()](./Array.reduce())
+- Sintaxe
+- Exercícios
+
+### 2) Recursos Externos
+
+#### Documentações
+- [MDN/Array](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Array)
+
+##
+
 </details>
 
 <details>
