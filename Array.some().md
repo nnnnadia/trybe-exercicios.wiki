@@ -33,4 +33,3 @@ arr.some((element [, index [, array]]]) => {
 #### [:arrow_left: Array.find()](./Array.find()) | [Array.every() :arrow_right:](./Array.every())
 
 #### [🚀 Voltar](./home#bloco-8-higher-order-functions-do-javascript-es6)
-
