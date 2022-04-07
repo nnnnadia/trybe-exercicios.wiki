@@ -26,9 +26,9 @@ arr.find((element [, index [, array]]) => {
 ~~~
 
 ### Exercícios
-- [findDivisibleBy3And5.js](../B-array-find/findDivisibleBy3And5.js)
-- [findNameWithFiveLetters.js](../B-array-find/findNameWithFiveLetters.js)
-- [findMusic.js](../B-array-find/findMusic.js)
+- [findDivisibleBy3And5.js](https://github.com/nnnnadia/trybe-exercicios/blob/main/modulo1-fundamentos/bloco8-higher-order-functions-javascript-es6/dia8-2/B-array-find/findDivisibleBy3And5.js)
+- [findNameWithFiveLetters.js](https://github.com/nnnnadia/trybe-exercicios/blob/main/modulo1-fundamentos/bloco8-higher-order-functions-javascript-es6/dia8-2/B-array-find/findNameWithFiveLetters.js)
+- [findMusic.js](https://github.com/nnnnadia/trybe-exercicios/blob/main/modulo1-fundamentos/bloco8-higher-order-functions-javascript-es6/dia8-2/B-array-find/findMusic.js)
 
 ##
 
