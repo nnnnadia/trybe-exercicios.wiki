@@ -106,9 +106,6 @@
 - [Node.js/Assert](https://nodejs.org/api/assert.html)
 - [Jest/Expect](https://jestjs.io/docs/expect)
 
-##### Referências
-- [Trybe](https://www.betrybe.com/)
-
 ##
 
 </details>
@@ -164,9 +161,6 @@
 ##### Documentações
 - [npm Docs](https://docs.npmjs.com/)
 - [React Docs](https://reactjs.org/docs/getting-started.html)
-
-##### Referências
-- [Trybe](https://www.betrybe.com/)
 
 ##
 
