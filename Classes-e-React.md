@@ -3,6 +3,6 @@
 
 ##
 
-#### [:arrow_left: ReactDOM.render](./ReactDOM.render)
+#### [:arrow_left: Import](./Import)
 
 #### [:rocket: Voltar](./home#bloco-10-introdução-à-react)
