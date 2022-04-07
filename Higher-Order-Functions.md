@@ -49,6 +49,6 @@ console.log(numberGenerator);
 
 ##
 
-#### [⬅️  First-Class Functions](./First-Class-Functions) | [Exercícios ➡️ ](./Exercícios)
+#### [⬅️  First-Class Functions](./First-Class-Functions)
 
 #### [🚀 Voltar](./home#bloco-8-higher-order-functions-do-javascript-es6)
