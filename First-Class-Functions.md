@@ -4,7 +4,7 @@ Um *first-class citizen* (cidadão de primeira classe) em uma linguagem de progr
 
 ##
 
-#### [⬅️  Por que isso é importante?](./Por-que-isso-é-importante%3F) | [Higher Order Functions ➡️ ](./higher-order-functions.md#higher-order-functions)
+#### [⬅️  Por que isso é importante?](./Por-que-isso-é-importante%3F) | [Higher Order Functions ➡️ ](./Higher-Order-Functions)
 
 #### [🚀 Voltar](./home#bloco-8-higher-order-functions-do-javascript-es6)
 
