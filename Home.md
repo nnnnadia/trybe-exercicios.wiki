@@ -151,10 +151,15 @@
 - Renderizando um elemento
 - Sintaxe
 
-#### 4) [Classes e React](./Classes-e-React)
+#### 4) [Import](./Import)
+- Importando CSS
+- Importando o React
+- Importando módulos
+
+#### 5) [Classes e React](./Classes-e-React)
 - Exercícios
 
-#### 5) Recursos Externos
+#### 6) Recursos Externos
 
 ##### Documentações
 - [npm Docs](https://docs.npmjs.com/)
