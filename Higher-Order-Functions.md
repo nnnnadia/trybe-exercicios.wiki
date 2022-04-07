@@ -45,10 +45,10 @@ console.log(numberGenerator);
 > Códigos retirados do Course da Trybe.
 
 ### Exercícios
-- [doingThings.js](../A-estruturando-uma-hof/doingThings.js)
+- [doingThings.js](../../blob/main/modulo1-fundamentos/bloco8-higher-order-functions-javascript-es6/dia8-1/A-estruturando-uma-hof/doingThings.js)
 
 ##
 
-#### [⬅️  First-Class Functions](./First-Class-Functions) | [Exercícios ➡️ ](../X-agora-a-pratica/exercicios.md#exercícios)
+#### [⬅️  First-Class Functions](./First-Class-Functions) | [Exercícios ➡️ ](./Exercícios)
 
 #### [🚀 Voltar](./home#bloco-8-higher-order-functions-do-javascript-es6)
