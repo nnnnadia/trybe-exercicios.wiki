@@ -115,6 +115,8 @@
 <details>
 <summary> 8.1: JavaScript ES6 - Introdução a Higher Order Functions </summary>
 
+##
+
 ### 1) [Por que isso é importante?](./Por-que-isso-é-importante%3F)
 - Introdução
 - As 7 principais regras do Clean Code
