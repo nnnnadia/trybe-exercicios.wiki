@@ -30,6 +30,6 @@ arr.every((element [, index [, array]]) => {
 
 ##
 
-#### [:arrow_left: Array.some()](./array-some.md#arraysome) | [Array.sort() :arrow_right:](./array-sort.md#arraysort)
+#### [:arrow_left: Array.some()](./Array.some()) | [Array.sort() :arrow_right:](./Array.sort())
 
 #### [🚀 Voltar](./home#bloco-8-higher-order-functions-do-javascript-es6)
