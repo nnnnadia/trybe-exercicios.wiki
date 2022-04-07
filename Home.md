@@ -179,6 +179,22 @@
 
 <details>
 <summary> 8.3: JavaScript ES6 - Higher Order Functions - map e filter </summary>
+
+##
+
+### 1) [Array.filter()](Array.filter())
+- Sintaxe
+
+### 2) [Array.map()](Array.map())
+- Sintaxe
+
+### 3) Recursos Externos
+
+#### Documentações
+- [MDN/Array](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Array)
+
+##
+
 </details>
 
 <details>
