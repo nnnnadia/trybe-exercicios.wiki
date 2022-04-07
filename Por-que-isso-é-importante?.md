@@ -16,6 +16,6 @@ O uso das HOFs é fundamental para a prática da programação chamada *Clean Co
 
 ##
 
-#### [First-Class Functions ➡️ ](./)
+#### [First-Class Functions ➡️ ](./First-Class-Functions)
 
 #### [🚀 Voltar](./home#bloco-8-higher-order-functions-do-javascript-es6)
