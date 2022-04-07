@@ -235,7 +235,7 @@
 - Sintaxe
 - Exercícios
 
-### 5) [Default Destructuring](./Default Destructuring)
+### 5) [Default Destructuring](./Default-Destructuring)
 - Sintaxe
 - Exercícios
 
