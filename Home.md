@@ -217,6 +217,44 @@
 
 <details>
 <summary> 8.5: JavaScript ES6 - spread operator, parâmetro rest, destructing e mais </summary>
+
+##
+
+### 1) [Spread Operator](./Spread-Operator)
+- Sintaxe
+- Exercícios
+
+### 2) [Parâmetro Rest](./Parâmetro-Rest)
+- Sintaxe
+
+### 3) [Object Destructuring](./Object-Destructuring)
+- Sintaxe
+- Exercícios
+
+### 4) [Array Destructuring](./Array-Destructuring)
+- Sintaxe
+- Exercícios
+
+### 5) [Default Destructuring](./Default Destructuring)
+- Sintaxe
+- Exercícios
+
+### 6) [Object Property Shorthand](./Object-Property-Shorthand)
+- Definição
+- Exercícios
+
+### 7) [Default Parameters](./Default-Parameters)
+- Definição
+- Exercícios
+
+### 8)
+#### Documentações
+- [MDN/Sintaxe de Espalhamento](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Operators/Spread_syntax)
+- [MDN/Parâmetro Rest](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters)
+- [MDN/Atribuição via desestruturação](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)
+
+##
+
 </details>
 
 #### Bloco 9: JavaScript e Testes Assíncronos
