@@ -1,9 +1,9 @@
 ## Módulos
 
-[Fundamentos do Desenvolvimento Web](#fundamentos-do-desenvolvimento-web-heavy_check_mark)
+[Fundamentos do Desenvolvimento Web](home#fundamentos-do-desenvolvimento-web-heavy_check_mark)
 
-[Desenvolvimento Front-End](#desenvolvimento-front-end-white_check_mark)
+[Desenvolvimento Front-End](home#desenvolvimento-front-end-white_check_mark)
 
-[Desenvolvimento Back-End](#desenvolvimento-back-end-hourglass_flowing_sand)
+[Desenvolvimento Back-End](home#desenvolvimento-back-end-hourglass_flowing_sand)
 
-[Ciência da Computação](#ciência-da-computação-hourglass_flowing_sand)
+[Ciência da Computação](home#ciência-da-computação-hourglass_flowing_sand)
