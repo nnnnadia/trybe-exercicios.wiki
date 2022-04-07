@@ -7,5 +7,3 @@
 [Desenvolvimento Back-End](#desenvolvimento-back-end-hourglass_flowing_sand)
 
 [Ciência da Computação](#ciência-da-computação-hourglass_flowing_sand)
-
-[Referências](#referências-2)
