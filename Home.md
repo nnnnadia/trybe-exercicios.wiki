@@ -121,10 +121,10 @@
 - Introdução
 - As 7 principais regras do Clean Code
 
-### 2) [First-Class Functions](Z-conteudo-recursos/first-class-functions.md#first-class-functions)
+### 2) [First-Class Functions](./First-Class-Functions)
 - Definição
 
-### 3) [Higher Order Functions](Z-conteudo-recursos/higher-order-functions.md#higher-order-functions)
+### 3) [Higher Order Functions](./Higher-Order-Functions)
 - Definição
 - Estruturando uma HOF
 - Exercícios
@@ -145,6 +145,36 @@
 
 <details>
 <summary> 8.2: JavaScript ES6 - Higher Order Functions - forEach, find, some, every, sort </summary>
+
+##
+
+### 1) [Array.forEach()](./Array.forEach())
+- Sintaxe
+- Exercícios
+
+### 2) [Array.find()](./Array.find())
+- Sintaxe
+- Exercícios
+
+### 3) [Array.some()](./Array.some())
+- Sintaxe
+- Exercícios
+
+### 4) [Array.every()](./Array.every())
+- Sintaxe
+- Exercícios
+
+### 5) [Array.sort()](./Array.sort())
+- Sintaxe
+- Exercícios
+
+### 6) Recursos Externos
+
+#### Documentações
+- [MDN/Array](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Array)
+
+##
+
 </details>
 
 <details>
