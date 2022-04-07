@@ -6,6 +6,7 @@ import './Arquivo.css';
 ### Importando o React
 ~~~javascript
 import React from 'react';
+import * as ReactDOM from 'react-dom';
 ~~~
 
 ### Importando módulos
