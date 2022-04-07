@@ -112,12 +112,53 @@
 
 #### Bloco 8: Higher Order Functions do JavaScript ES6
 
-- [ ] 8.1: _[JavaScript ES6 - Introdução a Higher Order Functions](modulo1-fundamentos/bloco8-higher-order-functions-javascript-es6/dia8-1#81-javascript-es6---introdução-a-higher-order-functions)_
-- [x] 8.2: _[JavaScript ES6 - Higher Order Functions - forEach, find, some, every, sort](modulo1-fundamentos/bloco8-higher-order-functions-javascript-es6/dia8-2#82-javascript-es6---higher-order-functions---foreach-find-some-every-sort)_
-- [x] 8.3: _[JavaScript ES6 - Higher Order Functions - map e filter](modulo1-fundamentos/bloco8-higher-order-functions-javascript-es6/dia8-3/#83-javascript-es6---higher-order-functions---map-e-filter)_
-- [x] 8.4: _[JavaScript ES6 - Higher Order Functions - reduce](modulo1-fundamentos/bloco8-higher-order-functions-javascript-es6/dia8-4#84-javascript-es6---higher-order-functions---reduce)_
-- [x] 8.5: _[JavaScript ES6 - spread operator, parâmetro rest, destructing e mais](modulo1-fundamentos/bloco8-higher-order-functions-javascript-es6/dia8-5#85-javascript-es6---spread-operator-parâmetro-rest-destructuring-e-mais)_
-- [ ] 8.6: _Projeto - Zoo functions_
+<details>
+<summary> 8.1: JavaScript ES6 - Introdução a Higher Order Functions </summary>
+
+### 1) [Por que isso é importante?](./Por-que-isso-é-importante%3F)
+- Introdução
+- As 7 principais regras do Clean Code
+
+### 2) [First-Class Functions](Z-conteudo-recursos/first-class-functions.md#first-class-functions)
+- Definição
+
+### 3) [Higher Order Functions](Z-conteudo-recursos/higher-order-functions.md#higher-order-functions)
+- Definição
+- Estruturando uma HOF
+- Exercícios
+
+### 4) [Exercícios](X-agora-a-pratica/exercicios.md#exercícios)
+- Agora a Prática
+
+### 5) Recursos Externos
+
+#### Documentações
+- [MDN/Função First-class](https://developer.mozilla.org/pt-BR/docs/Glossary/First-class_Function)
+- [MDN/Função Callback](https://developer.mozilla.org/pt-BR/docs/Glossary/Callback_function)
+
+#### Referências
+- [[Blog Trybe] Clean code: o que é, porque usar e principais regras!](https://blog.betrybe.com/tecnologia/clean-code/)
+- MARTIN, Robert C. - Clean Code: A Handbook of Agile Software Craftsmanship
+
+##
+
+</details>
+
+<details>
+<summary> 8.2: JavaScript ES6 - Higher Order Functions - forEach, find, some, every, sort </summary>
+</details>
+
+<details>
+<summary> 8.3: JavaScript ES6 - Higher Order Functions - map e filter </summary>
+</details>
+
+<details>
+<summary> 8.4: JavaScript ES6 - Higher Order Functions - reduce </summary>
+</details>
+
+<details>
+<summary> 8.5: JavaScript ES6 - spread operator, parâmetro rest, destructing e mais </summary>
+</details>
 
 #### Bloco 9: JavaScript e Testes Assíncronos
 
