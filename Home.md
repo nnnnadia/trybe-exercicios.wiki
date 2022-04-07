@@ -247,7 +247,7 @@
 - Definição
 - Exercícios
 
-### 8)
+### 8) Recursos Externos
 #### Documentações
 - [MDN/Sintaxe de Espalhamento](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Operators/Spread_syntax)
 - [MDN/Parâmetro Rest](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters)
