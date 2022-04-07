@@ -129,10 +129,7 @@
 - Estruturando uma HOF
 - Exercícios
 
-### 4) [Exercícios](X-agora-a-pratica/exercicios.md#exercícios)
-- Agora a Prática
-
-### 5) Recursos Externos
+### 4) Recursos Externos
 
 #### Documentações
 - [MDN/Função First-class](https://developer.mozilla.org/pt-BR/docs/Glossary/First-class_Function)
