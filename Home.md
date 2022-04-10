@@ -309,9 +309,11 @@
 ## 
 
 ### 1) [De Função ou Classe](./De-Função-ou-Classe)
--Comparativo
+- Comparativo
 
 ### 2) [Props](./Props)
+- Como usar
+- Exercícios
 
 ### ) Recursos Externos
 
