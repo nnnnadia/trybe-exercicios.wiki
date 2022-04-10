@@ -1,3 +1,5 @@
+### Como usar
+
 As props são para os componentes como parâmetros são para funções.
 
 Abstraindo os "como"s e "porque"s vamos entender como passar um dado para um componente e manipulá-lo. Quando chamamos um componente, por exemplo:
