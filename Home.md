@@ -303,8 +303,30 @@
 ##
 
 </details>
+<details>
+<summary> 10.2: Componentes React </summary>
 
-- [ ] 10.2: _Componentes React_
+##
+
+## 
+
+### 1) [De Função ou Classe](./De-Função-ou-Classe)
+-Comparativo
+
+### 2) [Props](./Props)
+
+### ) Recursos Externos
+
+#### Documentações
+- []()
+
+#### Referências
+- []()
+
+##
+
+</details>
+
 - [ ] 10.3: _Projeto - Sistema Solar_
 
 #### Bloco 11: Componentes com Estado, Eventos e Formulários com React
