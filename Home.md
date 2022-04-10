@@ -313,9 +313,17 @@
 
 ### 2) [Props](./Props)
 - Como usar
+- Props são apenas para leitura
 - Exercícios
 
-### ) Recursos Externos
+### 3) [Composição de Componentes](./Composição-de-Componentes)
+- Exercícios
+
+### 4) * [Editing Lista de Componentes e Chaves](./Lista-de-Componentes-e-Chaves)
+
+### 5) * [PropTypes](./PropTypes)
+
+### 6) Recursos Externos
 
 #### Documentações
 - [React/Components and Props](https://reactjs.org/docs/components-and-props.html)
@@ -323,8 +331,6 @@
 ##
 
 </details>
-
-- [ ] 10.3: _Projeto - Sistema Solar_
 
 #### Bloco 11: Componentes com Estado, Eventos e Formulários com React
 
