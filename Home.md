@@ -306,8 +306,6 @@
 <details>
 <summary> 10.2: Componentes React </summary>
 
-##
-
 ## 
 
 ### 1) [De Função ou Classe](./De-Função-ou-Classe)
@@ -318,10 +316,7 @@
 ### ) Recursos Externos
 
 #### Documentações
-- []()
-
-#### Referências
-- []()
+- [React/Components and Props](https://reactjs.org/docs/components-and-props.html)
 
 ##
 
