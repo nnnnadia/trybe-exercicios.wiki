@@ -25,6 +25,9 @@ class SayHello extends React.Component {
 }
 ~~~
 
+### Exercícios
+- [exercício 1](https://github.com/nnnnadia/trybe-exercicios/commit/8e196bdc1f0493ead851ddf1bc0e0cc16e8e9fe3)
+
 ##
 
 #### [:arrow_left: De Função ou Classe](./De-Função-ou-Classe) | [Composição de Componentes :arrow_right:](./Composição-de-Componentes)
