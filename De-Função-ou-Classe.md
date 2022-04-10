@@ -22,3 +22,9 @@ class SayHello extends React.Component {
 ~~~
 
 Ambos possuem recursos adicionais que serão discutidos posteriormente.
+
+##
+
+#### [Props :arrow_right:](./Props)
+
+#### [:rocket: Voltar](./home#bloco-10-introdução-à-react)
