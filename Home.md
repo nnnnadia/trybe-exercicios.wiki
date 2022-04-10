@@ -297,22 +297,22 @@
 
 ##
 
-### 1) [Application Programming Interface (API)](Z-conteudo-recursos/application-programming-interface-api.md#application-programming-interface-api)
+### 1) [Application Programming Interface (API)](./Application-Programming-Interface-(API))
 - Definição
 - Como as APIs funcionam?
 - O que é JSON e por que usamos?
 
-### 2) [Promises](Z-conteudo-recursos/promises.md#promises)
+### 2) [Promises](./Promises)
 - O que são?
 
-### 3) [Fetch API](Z-conteudo-recursos/fetch-api.md#fetch-api)
+### 3) [Fetch API](./Fetch-API)
 - O que é?
 - Sintaxe
 
-### 4) [Async e Await](Z-conteudo-recursos/async-await.md#async-e-await)
+### 4) [Async e Await](./Async-e-Await)
 - Sintaxe
 
-### 5) [Para Fixar](Z-conteudo-recursos/para-fixar.md#para-fixar)
+### 5) [Para Fixar](./Para-Fixar)
 - Exercícios
 
 ### 6) Recursos Externos
@@ -333,7 +333,7 @@
 
 ## 9.3: Jest - Testes Assíncronos
 
-### 1) [async/await](Z-conteudo-recursos/async-await.md#asyncawait)
+### 1) [async/await](./async-await)
 - Sintaxe
 - Exercícios
 
