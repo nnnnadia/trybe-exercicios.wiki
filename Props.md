@@ -27,6 +27,26 @@ class SayHello extends React.Component {
 }
 ~~~
 
+### Props são apenas para leitura
+
+React tem uma regra rígida:
+
+> "Todos os componentes React devem agir como funções puras em relação as suas props."
+
+Isto quer dizer que seja como função ou seja como classe, um componente **nunca** deve modificar as suas props.
+
+~~~javascript
+// exemplo de função pura
+function sum(a, b) {
+  return a + b;
+}
+
+// exemplo de função impura
+function withdraw(account, amount) {
+  account.total -= amount;
+}
+~~~
+
 ### Exercícios
 - [exercício 1](https://github.com/nnnnadia/trybe-exercicios/commit/8e196bdc1f0493ead851ddf1bc0e0cc16e8e9fe3)
 
