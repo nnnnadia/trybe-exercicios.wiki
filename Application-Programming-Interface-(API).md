@@ -22,16 +22,16 @@ Apesar do nome o JSON não é um objeto nativo do JavaScript, mas temos um objet
 
 Imagine que queremos utilizar uma API, visitando o link temos algo como:
 
-![JSON em string](../modulo1-fundamentos/bloco9-javascript-testes-assincronos/dia9-2/Z-conteudo-recursos/json-string.png)
+![JSON em string](https://github.com/nnnnadia/trybe-exercicios/blob/main/modulo1-fundamentos/bloco9-javascript-testes-assincronos/dia9-2/Z-conteudo-recursos/json-string.png)
 > Imagens ilustrativas
 
 Então precisamos traduzi-la com o JSON.parse() para o JavaScript:
 
-![JSON analisado](../modulo1-fundamentos/bloco9-javascript-testes-assincronos/dia9-2/Z-conteudo-recursos/json-parsed.png)
+![JSON analisado](https://github.com/nnnnadia/trybe-exercicios/blob/main/modulo1-fundamentos/bloco9-javascript-testes-assincronos/dia9-2/Z-conteudo-recursos/json-parsed.png)
 
 (o caminho contrário é feito com o JSON.stringfy().)
 
-> ![exemplo de parsing](../modulo1-fundamentos/bloco9-javascript-testes-assincronos/dia9-2/Z-conteudo-recursos/parse-exemple.png)
+> ![exemplo de parsing](https://github.com/nnnnadia/trybe-exercicios/blob/main/modulo1-fundamentos/bloco9-javascript-testes-assincronos/dia9-2/Z-conteudo-recursos/parse-exemple.png)
 > 
 > A análise sintática transforma um texto na entrada em uma estrutura de dados, em geral uma árvore, o que é conveniente para processamento posterior e captura a hierarquia implícita desta entrada.
 > 
