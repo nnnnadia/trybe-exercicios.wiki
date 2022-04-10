@@ -3,7 +3,7 @@
 <summary>  </summary>
 </details>
 -->
-# Anotações, Exercícios e Referências
+# Anotações e Referências
 
 ## Fundamentos do Desenvolvimento Web :heavy_check_mark:
 
