@@ -17,6 +17,6 @@ Entretanto, lembre que nem toda callback é assíncrona, nas HOF elas são sínc
 
 ##
 
-#### [⬅️  Operações Assíncronas](./Operações-Assíncronas) | [Lidando com erros em operações assíncronas ➡️](./Lidando-com-erros-em-operações-assíncronas)
+#### [⬅️ Operações Assíncronas](./Operações-Assíncronas) | [Lidando com erros em operações assíncronas ➡️](./Lidando-com-erros-em-operações-assíncronas)
 
 #### [:rocket: Voltar](./home#bloco-9-javascript-e-testes-assíncronos)
