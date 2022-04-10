@@ -21,6 +21,6 @@ Uma função assíncrona pode conter uma expressão await, que pausa a execuçã
 
 ##
 
-#### [⬅️ Application Programming Interface (API)](./Application-Programming-Interface-(API)) | [Fetch API ➡️](./FetchAPI)
+#### [⬅️ Fetch API](./Fetch-API) | [Para Fixar ➡️](./Para-Fixar)
 
 #### [:rocket: Voltar](./home#bloco-9-javascript-e-testes-assíncronos)
