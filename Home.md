@@ -259,10 +259,92 @@
 
 #### Bloco 9: JavaScript e Testes Assíncronos
 
-- [x] 9.1: _[JavaScript Assíncrono e Callbacks](modulo1-fundamentos/bloco9-javascript-testes-assincronos/dia9-1/#91-javascript-assíncrono-e-callbacks)_
-- [x] 9.2: _[JavaScript Assíncrono - Fecth API e async/await](/modulo1-fundamentos/bloco9-javascript-testes-assincronos/dia9-2#92-javascript-assíncrono---fetch-api-e-asyncawait)_
-- [ ] 9.3: _[Jest - Testes Assíncronos](modulo1-fundamentos/bloco9-javascript-testes-assincronos/dia9-3/#93-jest---testes-assíncronos)_
-- [ ] 9.4: _Projeto - Carrinho de Compras_
+<details>
+<summary> 9.1: JavaScript Assíncrono e Callbacks </summary>
+
+##
+
+### 1) [Operações Assíncronas](./Operações-Assíncronas)
+- Programação síncrona
+- Programação assíncrona
+  
+### 2) [Callbacks](./Callbacks)
+- Definição
+- Exercícios
+
+### 3) [Lidando com erros em operações assíncronas](./Lidando-com-erros-em-operações-assíncronas)
+- Exercícios
+
+### 4) [Testes Assíncronos com Callbacks](./Testes-Assíncronos-com-Callbacks)
+- Sintaxe
+
+### 5) [Setup e Teardown](./Setup-e-Teardown)
+- 3 ciclos do Jest
+- Ferramentas do setup e teardown
+
+### 6) Recursos Externos
+
+#### Documentações
+- [MDN/JavaScript Assíncrono](https://developer.mozilla.org/pt-BR/docs/Learn/JavaScript/Asynchronous)
+- [Jest/Testing Asynchronous Code](https://jestjs.io/docs/asynchronous#callbacks)
+- [Jest/Configuração e Desmontagem](https://jestjs.io/pt-BR/docs/setup-teardown)
+
+##
+
+</details>
+<details>
+<summary> 9.2: JavaScript Assíncrono - Fecth API e async/await </summary>
+
+##
+
+### 1) [Application Programming Interface (API)](Z-conteudo-recursos/application-programming-interface-api.md#application-programming-interface-api)
+- Definição
+- Como as APIs funcionam?
+- O que é JSON e por que usamos?
+
+### 2) [Promises](Z-conteudo-recursos/promises.md#promises)
+- O que são?
+
+### 3) [Fetch API](Z-conteudo-recursos/fetch-api.md#fetch-api)
+- O que é?
+- Sintaxe
+
+### 4) [Async e Await](Z-conteudo-recursos/async-await.md#async-e-await)
+- Sintaxe
+
+### 5) [Para Fixar](Z-conteudo-recursos/para-fixar.md#para-fixar)
+- Exercícios
+
+### 6) Recursos Externos
+
+#### Documentações
+- [MDN/JavaScript Assíncrono](https://developer.mozilla.org/pt-BR/docs/Learn/JavaScript/Asynchronous)
+- [MDN/Client-side web APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs)
+- [MDN/Fetch API](https://developer.mozilla.org/pt-BR/docs/Web/API/Fetch_API)
+
+#### Referências
+- [Callback Hell](http://callbackhell.com/)
+
+##
+
+</details>
+<details>
+<summary> 9.3: Jest - Testes Assíncronos </summary>
+
+## 9.3: Jest - Testes Assíncronos
+
+### 1) [async/await](Z-conteudo-recursos/async-await.md#asyncawait)
+- Sintaxe
+- Exercícios
+
+### 2) Recursos Externos
+
+#### Documentações
+- [Jest/Testing Asynchronous Code](https://jestjs.io/docs/asynchronous)
+
+##
+
+</details>
 
 ## Desenvolvimento Front-End :white_check_mark:
 
