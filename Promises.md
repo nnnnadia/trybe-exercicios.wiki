@@ -14,6 +14,6 @@ Operações assíncronas são colocadas em uma fila de eventos que é executada 
 
 ##
 
-#### [⬅️ Application Programming Interface (API)](./Application-Programming-Interface-(API)) | [Fetch API ➡️](./FetchAPI)
+#### [⬅️ Application Programming Interface (API)](./Application-Programming-Interface-(API)) | [Fetch API ➡️](./Fetch-API)
 
 #### [:rocket: Voltar](./home#bloco-9-javascript-e-testes-assíncronos)
