@@ -401,14 +401,20 @@
 ### 3) [Composição de Componentes](./Composição-de-Componentes)
 - Exercícios
 
-### 4) * [Editing Lista de Componentes e Chaves](./Lista-de-Componentes-e-Chaves)
+### 4) [Lista de Componentes e Chaves](./Lista-de-Componentes-e-Chaves)
+- Renderizando dinamicamente
+- Chaves
 
-### 5) * [PropTypes](./PropTypes)
+### 5) [PropTypes](./PropTypes)
+- Checagem de tipos
+- Lista de PropTypes
 
 ### 6) Recursos Externos
 
 #### Documentações
 - [React/Components and Props](https://reactjs.org/docs/components-and-props.html)
+- [React/Listas e Chaves](https://pt-br.reactjs.org/docs/lists-and-keys.html)
+- [React/Checagem de tipos (Typechecking) com PropTypes](https://pt-br.reactjs.org/docs/typechecking-with-proptypes.html)
 
 ##
 
