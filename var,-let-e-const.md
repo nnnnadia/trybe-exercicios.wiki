@@ -65,3 +65,9 @@ const e = [1, 2, 3];
 e.push(4); // legal
 e = [1, 2, 3, 4]; // ilegal
 ~~~
+
+##
+
+#### [Template Literals :arrow_right:](./Template-Literals)
+
+#### [🚀 : Voltar](./home#bloco-7-introdução-à-javascript-es6-e-testes-unitários)
