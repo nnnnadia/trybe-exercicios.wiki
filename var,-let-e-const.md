@@ -70,4 +70,4 @@ e = [1, 2, 3, 4]; // ilegal
 
 #### [Template Literals :arrow_right:](./Template-Literals)
 
-#### [🚀 : Voltar](./home#bloco-7-introdução-à-javascript-es6-e-testes-unitários)
+#### [🚀  Voltar](./home#bloco-7-introdução-à-javascript-es6-e-testes-unitários)
