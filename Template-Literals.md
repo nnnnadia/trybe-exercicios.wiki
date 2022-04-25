@@ -13,6 +13,6 @@ Literais demarcados por crases (`) que permitem criar strings com múltiplas lin
 
 ##
 
-#### [:arrow_left: var, let e const](./var,-let-e-const) | [Arrow functions :arrow_right:](./Arrow-functions)
+#### [:arrow_left: var, let e const](./var,-let-e-const) | [Arrow Functions :arrow_right:](./Arrow-Functions)
 
 #### [:rocket: Voltar](./home#bloco-7-introdução-à-javascript-es6-e-testes-unitários)
