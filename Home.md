@@ -64,10 +64,41 @@
 
 <details>
 <summary> 7.1: JavaScript ES6 - let, const, arrow functions e template literals </summary>
+
+##
+
+#### 1) [var, let e const](./var,-let-e-const)
+  - var
+  - let
+  - const
+
+#### 2) [Template Literals](./Template-Literals)
+  - Definição
+
+#### 3) [Arrow Functions](./Arrow-Functions)
+  - Comparando funções tradicionais e arrow functions
+
+#### 4) [Ternary Operator](./Ternary-Operator)
+  - Comparando declarações if...else e operadores ternários
+
+#### 5) Recursos Externos
+
+##### Documentações
+- [MDN/var](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var)
+- [MDN/let](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let)
+- [MDN/const](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const)
+- [MDN/Template literals (Template strings)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
+- [MDN/Arrow function expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
+- [MDN/Conditional (ternary) operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
+
+##
+
 </details>
+
 <details>
 <summary> 7.2: JavaScript ES6 - Fluxo de exceção e Objetos </summary>
 </details>
+
 <details>
 <summary> 7.3 JavaScript ES6 - Primeiros passos em Jest </summary>
 
