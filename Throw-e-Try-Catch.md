@@ -27,8 +27,6 @@ Cria uma instância de um tipo de objeto criado pelo usuário ou nativo que poss
 
 Cria um objeto de erro, além dos erros padrões que vêm embutidos, também é possível usar como objeto base para exceções definidas pelo usuário.
 
-##### Sintaxe
-
 > ~~~javascript
 > new Error([message[, fileName[, lineNumber]]]);
 > ~~~
