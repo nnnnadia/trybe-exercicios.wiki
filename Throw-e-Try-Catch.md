@@ -35,7 +35,6 @@ Cria um objeto de erro, além dos erros padrões que vêm embutidos, também é 
 > - message (opcional): descrição do erro legível para humanos.
 > - fileName (opcional): por padrão é o nome do arquivo contendo o código que chamou o construtor de `Error()`.
 > - lineNumber (opcional): por padrão é o número da linha contendo a invocação do construtor `Error()`.
-##
 
 #### try...catch
 
@@ -60,7 +59,9 @@ As declarações try...catch delimitam um bloco de testagem e caso uma exceção
 > - catch_statements_1, catch_statements_2: declarações que são executadas se uma exceção é lançada no bloco `try`.
 > - exception_var_1, exception_var_2: um identificador que leva um objeto exceção para uma cláusula `catch` associada.
 > - condition_1: uma expressão condicional.
-> - finally_statements: declarações que são executadas depois que a declaração try é completada. Essas declarações são executadas independentemente se uma exceção foi ou não lançada ou capturada. 
+> - finally_statements: declarações que são executadas depois que a declaração try é completada. Essas declarações são executadas independentemente se uma exceção foi ou não lançada ou capturada.
+
+##
 
 #### [ :arrow_right:](./)
 
