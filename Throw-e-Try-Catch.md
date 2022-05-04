@@ -61,6 +61,6 @@ As declarações try...catch delimitam um bloco de testagem e caso uma exceção
 
 ##
 
-#### [ :arrow_right:](./)
+#### [Objetos: Adicionando novas chaves :arrow_right:](./Objetos:-Adicionando-novas-chaves)
 
 #### [🚀  Voltar](./home#bloco-7-introdução-à-javascript-es6-e-testes-unitários)
