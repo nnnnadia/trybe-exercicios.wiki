@@ -97,6 +97,14 @@
 
 <details>
 <summary> 7.2: JavaScript ES6 - Fluxo de exceção e Objetos </summary>
+
+##
+
+#### 1) [Throw e Try/Catch](./Throw-e-Try-Catch)
+- Fluxo de Exceção
+
+##
+
 </details>
 
 <details>
