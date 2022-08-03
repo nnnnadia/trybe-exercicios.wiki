@@ -509,4 +509,26 @@
 
 ## Desenvolvimento Back-End :hourglass_flowing_sand:
 
+##### Bloco 19: Docker: Utilizando Containers
+
+<details>
+<summary> 19.1: Utilizando Containers </summary>
+
+##
+
+#### 1) [Instalação do Docker](./Instalacao-do-docker)
+
+#### ) Recursos Externos
+
+##### Documentações
+- []()
+
+##
+
+</details>
+
+- [ ] 19.2: _Manipulando Imagens
+- [ ] 19:3: _Orquestrando Containers com Docker Compose_
+- [ ] 19.4: _Projeto - Docker To Do List_
+
 ## Ciência da Computação :hourglass_flowing_sand:
