@@ -30,6 +30,6 @@ Por padrão um container é isolado dos outros containers e da máquina hospedei
 
 ##
 
-#### [⬅️ Instalação do Docker](https://github.com/nnnnadia/trybe-exercicios/wiki/Instalacao-do-docker) | [Comandos basicos do Docker :arrow_right:](./comandos-basicos-do-docker)
+#### [⬅️ Instalação do Docker](https://github.com/nnnnadia/trybe-exercicios/wiki/Instalacao-do-docker) | [Comandos basicos do Docker ➡️](./comandos-basicos-do-docker)
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#bloco-19-docker-utilizando-containers)
