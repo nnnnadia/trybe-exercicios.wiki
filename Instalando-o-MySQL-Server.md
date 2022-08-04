@@ -57,6 +57,32 @@ systemctl start mysql
 systemctl stop mysql
 ~~~
 
+### Inicialização
+
+~~~bash 
+# desabilita inicialização do servidor junto com o sistema
+sudo systemctl disable mysql
+
+# para iniciar o servidor
+sudo systemctl start mysql
+~~~
+
+### Desinstalação
+
+~~~bash
+# remova todos os pacotes instalados
+sudo apt-get remove mysql-server mysql-client mysql-common
+
+# remova os arquivos de dependências que não são mais necessários e as
+# versões antigas dos arquivos de pacotes
+sudo apt-get autoremove
+sudo apt-get autoclean
+
+# remova os arquivos do mysql que podem ter ficado para trás
+sudo rm -rf /var/li/mysql
+sudo rm -rf /etc/mysql
+~~~
+
 ##
 
 #### [:arrow_left: Constraints, Chaves Primárias e Estrangeiras](./Constraints,-Chaves-Primárias-e-Estrangeiras) | [ :arrow_right:](./)
