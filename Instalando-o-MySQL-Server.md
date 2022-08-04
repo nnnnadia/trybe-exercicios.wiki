@@ -85,7 +85,7 @@ sudo rm -rf /etc/mysql
 
 ##
 
-#### [:arrow_left: Constraints, Chaves Primárias e Estrangeiras](./Constraints,-Chaves-Primárias-e-Estrangeiras) | [ :arrow_right:](./)
+#### [:arrow_left: Constraints, Chaves Primárias e Estrangeiras](./Constraints,-Chaves-Primárias-e-Estrangeiras) | [MySQL na Linha de Comando :arrow_right:](./MySQL-na-Linha-de-Comando)
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#desenvolvimento-back-end-white_check_mark)
 
