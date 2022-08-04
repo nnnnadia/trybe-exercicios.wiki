@@ -1,6 +1,6 @@
 ## Módulos
 
-[Fundamentos do Desenvolvimento Web](home#fundamentos-do-desenvolvimento-web-heavy_check_mark)
+[Fundamentos do Desenvolvimento Web](https://github.com/nnnnadia/trybe-exercicios/wiki#fundamentos-do-desenvolvimento-web-heavy_check_mark)
 
 [Desenvolvimento Front-End](home#desenvolvimento-front-end-white_check_mark)
 
