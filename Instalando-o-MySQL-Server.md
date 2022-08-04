@@ -44,6 +44,19 @@ Enter password: # senha-do-usuario
 mysql>
 ~~~
 
+### Status
+
+~~~bash
+# virificar status
+sudo systemctl status mysql
+
+# começar
+systemctl start mysql
+
+# parar
+systemctl stop mysql
+~~~
+
 ##
 
 #### [:arrow_left: Constraints, Chaves Primárias e Estrangeiras](./Constraints,-Chaves-Primárias-e-Estrangeiras) | [ :arrow_right:](./)
