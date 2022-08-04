@@ -518,10 +518,21 @@
 
 #### 1) [Instalação do Docker](./Instalacao-do-docker)
 
+#### 2) [Conceitos iniciais do Docker](./conceitos-iniciais-do-docker)
+- Arquitetura Docker
+- Referências
+
+#### 3) [Comandos básicos do Docker](./comandos-basicos-do-docker)
+- Executando um novo container
+- Listando os containers
+- Removendo um container
+- Listando imagens
+- Obtendo ajuda
+
 #### ) Recursos Externos
 
 ##### Documentações
-- []()
+- [Docker docs](https://docs.docker.com/)
 
 ##
 
