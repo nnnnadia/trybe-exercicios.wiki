@@ -9,6 +9,6 @@ Ou restrições são regras para limitas os tipos de dados que são inseridos na
 
 ##
 
-#### [Instalando o MySQL Server :arrow_right:](./)
+#### [Instalando o MySQL Server :arrow_right:](./Instalando-o-MySQL-Server)
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki)
