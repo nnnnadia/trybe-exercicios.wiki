@@ -552,7 +552,8 @@
 #### 1) [Constraints, Chaves Primárias e Estrangeiras](./Constraints,-Chaves-Primárias-e-Estrangeiras)
 - Constraints
 
-#### 2) [Instalando MySQL Server](./)
+#### 2) [Instalando MySQL Server](./Instalando-o-MySQL-Server)
+- Usando no Docker
 - Instalação
 - Configuração
 - Status
@@ -562,7 +563,7 @@
 #### ) Recursos Externos
 
 ##### Documentações
-- [Docker docs](https://docs.docker.com/)
+- []()
 
 ##
 
