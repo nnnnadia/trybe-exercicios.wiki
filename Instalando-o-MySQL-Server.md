@@ -1,3 +1,6 @@
+### Utilizando no Docker
+[MySQL no Docker](https://github.com/tryber/sd-021-a-live-lectures/tree/mysql-install)
+
 ### Instalação
 
 ~~~bash
