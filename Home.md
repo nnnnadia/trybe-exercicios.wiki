@@ -385,7 +385,7 @@
 
 </details>
 
-## Desenvolvimento Front-End :white_check_mark:
+## Desenvolvimento Front-End :heavy_check_mark:
 
 #### Bloco 10: Introdução à React
 
@@ -507,9 +507,9 @@
 
 - [ ] 18.1: _Projeto - App de Receitas_
 
-## Desenvolvimento Back-End :hourglass_flowing_sand:
+## Desenvolvimento Back-End :white_check_mark:
 
-##### Bloco 19: Docker: Utilizando Containers
+#### Bloco 19: Docker: Utilizando Containers
 
 <details>
 <summary> 19.1: Utilizando Containers </summary>
@@ -541,5 +541,31 @@
 - [ ] 19.2: _Manipulando Imagens
 - [ ] 19:3: _Orquestrando Containers com Docker Compose_
 - [ ] 19.4: _Projeto - Docker To Do List_
+
+#### Bloco 20: Introdução à SQL
+
+<details>
+<summary> 20.1: Banco de Dados </summary>
+
+##
+
+#### 1) [Constraints, Chaves Primárias e Estrangeiras](./Constraints,-Chaves-Primárias-e-Estrangeiras)
+- Constraints
+
+#### 2) [Instalando MySQL Server](./)
+- Instalação
+- Configuração
+- Status
+- Inicialização
+- Desinstalação
+
+#### ) Recursos Externos
+
+##### Documentações
+- [Docker docs](https://docs.docker.com/)
+
+##
+
+</details>
 
 ## Ciência da Computação :hourglass_flowing_sand:
