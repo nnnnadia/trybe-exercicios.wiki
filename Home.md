@@ -530,7 +530,13 @@
 - Obtendo ajuda
 - Forçando parada
 
-#### ) Recursos Externos
+#### 4) [Comandos avançados do Docker](./Comandos-Avançados-do-Docker)
+- Executando comandos em um container ativo
+- Exibindo logs
+- Mostrar processos correndo em um container
+- Remover containers parados
+
+#### 5) Recursos Externos
 
 ##### Documentações
 - [Docker docs](https://docs.docker.com/)
