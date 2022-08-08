@@ -38,6 +38,14 @@ $ docker images
 # docker [COMMAND] [SUBCOMMAND] --help
 ~~~
 
+#### Forçando parada
+~~~bash
+# docker container stop [OPTIONS] CONTAINER [CONTAINER...]
+# a flag -t indica quanto tempo esperar antes de parar o processo
+
+$ docker stop -t 0 um_container
+~~~
+
 ##
 
 #### [⬅️ Conceitos Iniciais do Docker](./Conceitos-Iniciais-do-Docker) | [Comandos Avançados do Docker ➡️](./Comandos-Avancados-do-Docker)
