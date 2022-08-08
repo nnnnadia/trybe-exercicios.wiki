@@ -528,6 +528,7 @@
 - Removendo um container
 - Listando imagens
 - Obtendo ajuda
+- Forçando parada
 
 #### ) Recursos Externos
 
