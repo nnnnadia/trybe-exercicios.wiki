@@ -28,7 +28,7 @@ $ docker run --rm uma-imagem
 
 ##
 
-#### [⬅️ Obtendo e removendo imagens](./Obtendo-e-Removendo-Imagens) | [ ➡️](./)
+#### [⬅️ Obtendo e removendo imagens](./Obtendo-e-Removendo-Imagens) | [Criando nosso primeiro servidor web ➡️](./Criando-Nosso-Primeiro-Servidor-Web)
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#bloco-19-docker-utilizando-containers)
 
