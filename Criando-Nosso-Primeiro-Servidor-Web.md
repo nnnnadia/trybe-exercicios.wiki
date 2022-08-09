@@ -8,7 +8,7 @@ $ docker system prune -af
 ~~~
 [:page_facing_up:](https://docs.docker.com/engine/reference/commandline/system_prune/):point_left:
 
-#### Primeira imagem
+#### Construção da imagem
 ~~~
 FROM httpd:2.4
 COPY index.html /usr/local/apashe2/htdocs/
