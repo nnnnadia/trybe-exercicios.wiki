@@ -545,7 +545,32 @@
 
 </details>
 
-- [ ] 19.2: _Manipulando Imagens
+<details>
+<summary> 19.2: Manipulando Imagens </summary>
+
+##
+
+#### 1) [Obtendo e removendo imagens](./Obtendo-e-Removendo-Imagens)
+- _Pulling images_
+- Removendo imagens
+
+#### 2) [Criando nossa primeira imagem Docker](./Criando-Nossa-Primeira-Imagem-Docker)
+- Primeira imagem
+- Construindo uma imagem de um Dockerfile
+
+#### 3) [Criando nosso primeiro servidor web](./Criando-Nosso-Primeiro-Servidor-Web)
+- Construção da imagem
+- Subindo o servidor
+
+#### ) Recursos Externos
+
+##### Documentações
+- [Docker docs](https://docs.docker.com/)
+
+##
+
+</details>
+
 - [ ] 19:3: _Orquestrando Containers com Docker Compose_
 - [ ] 19.4: _Projeto - Docker To Do List_
 
