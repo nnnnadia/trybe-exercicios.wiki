@@ -28,7 +28,7 @@ Então com a porta exposta como declaramos no Dockerfile podemos quebrar o isola
 
 ##
 
-#### [⬅️ Criando nossa primeira imagem Docker](./Criando-Nossa-Primeira-Imagem-Docker) | [ ➡️](./)
+#### [⬅️ Criando nossa primeira imagem Docker](./Criando-Nossa-Primeira-Imagem-Docker) | [Criando imagens mais robustas ➡️](./Criando-Imagens-Mais-Robustas)
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#bloco-19-docker-utilizando-containers)
 
