@@ -562,10 +562,21 @@
 - Construção da imagem
 - Subindo o servidor
 
-#### ) Recursos Externos
+#### 4) [Criando imagens mais robustas](./Criando-Imagens-Mais-Robustas)
+- Arquivos iniciais
+- Novo container a partir da imagem
+- Criando imagens mais robustas
+
+#### 5) [RUN vs. ENTRYPOINT vs. CMD](./RUN-vs.-ENTRYPOINT-vs.-CMD)
+- RUN
+- ENTRYPOINT
+- CMD
+
+#### 6) Recursos Externos
 
 ##### Documentações
 - [Docker docs](https://docs.docker.com/)
+- [Dockerfile reference](https://docs.docker.com/engine/reference/builder/)
 
 ##
 
