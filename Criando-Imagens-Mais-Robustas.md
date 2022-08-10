@@ -1,3 +1,4 @@
+
 #### Antes de começar
 ~~~bash
 # docker system prune [OPTIONS]
@@ -40,7 +41,7 @@ Meu conteúdo super interessante!
 
 - Dockerfile
 
-~~~
+~~~dockerfile
 FROM nginx:1.21-alpine AS primeiro-estagio
 WORKDIR /site
 
@@ -72,6 +73,25 @@ docker rm -f meu-container
 Lembre-se de remover o container.
 
 ##
+
+#### Criando imagens mais robustas
+
+~~~dockerfile
+FROM alpine:3.14 AS primeiro-estagio
+WORKDIR /site
+
+COPY config.toml config.toml
+COPY index.html /site/layouts/index.html
+COPY _index.md /site/content/_index.md
+
+RUN apk add hugo
+RUN hugo --minify --gc
+
+FROM nginx:1.21-alpine AS segundo-estagio
+COPY --from=primeiro-estagio /site/public/ /usr/share/nginx/html
+ENTRYPOINT ["nginx", "-g", "daemon off;"]
+~~~
+Cada estágio é como uma imagem Docker intermediária
 
 #### [⬅️ Criando nosso primeiro servidor web](./Criando-Nosso-Primeiro-Servidor-Web) | [ ➡️](./)
 
