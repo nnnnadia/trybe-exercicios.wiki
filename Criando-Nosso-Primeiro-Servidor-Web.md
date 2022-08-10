@@ -1,4 +1,3 @@
-
 #### Antes de começar
 ~~~bash
 # docker system prune [OPTIONS]
