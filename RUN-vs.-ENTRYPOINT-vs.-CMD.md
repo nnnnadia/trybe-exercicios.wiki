@@ -19,6 +19,8 @@ CMD <comando> <argumento1> <argumento2> <argumentoN>
 ~~~
 Indica que comando **pode** ser executado ao iniciar a imagem.
 
+##
+
 #### [⬅️ Criando imagens mais robustas](./Criando-Imagens-Mais-Robustas)
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#bloco-19-docker-utilizando-containers)
