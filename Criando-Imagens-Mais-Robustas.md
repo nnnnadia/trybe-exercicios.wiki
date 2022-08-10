@@ -93,6 +93,6 @@ ENTRYPOINT ["nginx", "-g", "daemon off;"]
 ~~~
 Cada estágio é como uma imagem Docker intermediária
 
-#### [⬅️ Criando nosso primeiro servidor web](./Criando-Nosso-Primeiro-Servidor-Web) | [ ➡️](./)
+#### [⬅️ Criando nosso primeiro servidor web](./Criando-Nosso-Primeiro-Servidor-Web) | [RUN vs. ENTRYPOINT vs. CMD ➡️](./RUN-vs.-ENTRYPOINT-vs.-CMD)
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#bloco-19-docker-utilizando-containers)
