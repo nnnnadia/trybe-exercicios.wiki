@@ -72,8 +72,6 @@ docker rm -f meu-container
 ~~~
 Lembre-se de remover o container.
 
-##
-
 #### Criando imagens mais robustas
 
 ~~~dockerfile
@@ -92,6 +90,8 @@ COPY --from=primeiro-estagio /site/public/ /usr/share/nginx/html
 ENTRYPOINT ["nginx", "-g", "daemon off;"]
 ~~~
 Cada estágio é como uma imagem Docker intermediária
+
+##
 
 #### [⬅️ Criando nosso primeiro servidor web](./Criando-Nosso-Primeiro-Servidor-Web) | [RUN vs. ENTRYPOINT vs. CMD ➡️](./RUN-vs.-ENTRYPOINT-vs.-CMD)
 
