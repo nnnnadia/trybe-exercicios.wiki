@@ -63,9 +63,13 @@ ENTRYPOINT ["nginx", "-g", "daemon off;"]
 #### Novo container a partir da imagem
 ~~~bash
 $ docker build -t site-hugo .
-$ docker run --rm -d -p 1234:80 site-hugo
+$ docker run -p 1234:80 -d --name meu-container site-hugo
 ~~~
 A página HTML é exibida em `http://localhost:1234`.
+~~~bash
+docker rm -f meu-container
+~~~
+Lembre-se de remover o container.
 
 ##
 
