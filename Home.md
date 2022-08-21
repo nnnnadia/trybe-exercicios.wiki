@@ -603,10 +603,13 @@
 - Inicialização
 - Desinstalação
 
-#### ) Recursos Externos
+#### 3) [MySQL na Linha de Comando](./MySQL-na-Linha-de-Comando)
+- Acessando o MySQL
+- Alguns comandos
 
-##### Documentações
-- []()
+#### 4) [Entidade e relacionamento entre tabelas](./Entidade-e-relacionamento-entre-tabelas)
+- Entidade
+- Tipos de relacionamento
 
 ##
 
