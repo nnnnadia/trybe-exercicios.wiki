@@ -16,7 +16,7 @@ CREATE DATABASE nome_do_banco_de_dados;
 
 ##
 
-#### [:arrow_left: Instalando o MySQL Server](./Instalando-o-MySQL-Server) | [ :arrow_right:](./)
+#### [:arrow_left: Instalando o MySQL Server](./Instalando-o-MySQL-Server) | [Entidade e relacionamento entre tabelas :arrow_right:](./Entidade-e-relacionamento-entre-tabelas)
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#desenvolvimento-back-end-white_check_mark)
 
