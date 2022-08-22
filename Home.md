@@ -588,7 +588,7 @@
 #### Bloco 20: Introdução à SQL
 
 <details>
-<summary> 20.1: Banco de Dados </summary>
+<summary> 20.1: Banco de Dados SQL </summary>
 
 ##
 
@@ -610,6 +610,17 @@
 #### 4) [Entidade e relacionamento entre tabelas](./Entidade-e-relacionamento-entre-tabelas)
 - Entidade
 - Tipos de relacionamento
+
+##
+
+</details>
+
+<details>
+<summary> 20.2: Encontrando dados em um banco de dados </summary>
+
+##
+
+#### 1) [Encontrando dados em um banco de dados](./Encontrando-dados-em-um-banco-de-dados)
 
 ##
 
