@@ -15,7 +15,6 @@ Para o Node.js qualquer pasta contendo um arquivo `package.json` é um pacote.
 Executa scripts configurados no `package.json`, estes são atalhos para tarefas relacionadas ao pacote atual.
 
 ~~~json
-# package.json
 {
 	"scripts": {
 		"lint": "eslint ."
