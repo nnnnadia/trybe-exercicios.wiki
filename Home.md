@@ -633,7 +633,7 @@
 
 ##
 
-#### 1) [O que é o Node.js e porquê usá lo](./O-que-é-o-Node.js-e-porquê-usá-lo)
+#### 1) [O que é o Node.js e porquê usá-lo](./O-que-é-o-Node.js-e-porquê-usá-lo)
 - O que é Node.js?
 - Mas por que usar Node.js?
 
@@ -647,6 +647,25 @@
 - npm run
 - npm start & npm test
 - npm install
+
+#### 4) [Fluxo Assíncrono](./Fluxo-Assíncrono)
+- Tratando erros de forma síncrona
+- A mesma função com Promise
+- async/await
+
+##
+
+</details>
+
+<details>
+<summary> 22.2: Node.js: API REST com Express </summary>
+
+##
+
+#### 1) [Criando sua aplicação do zero](./Criando-sua-aplicação-do-zero)
+- Criando sua aplicação do zero
+- Instalando dependências
+- Git
 
 ##
 
