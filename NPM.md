@@ -71,7 +71,7 @@ npm install
 
 ##
 
-#### [:arrow_left: Módulos](./Módulos) | [ :arrow_right:](./)
+#### [:arrow_left: Módulos](./Módulos) | [Fluxo Assíncrono :arrow_right:](./Fluxo-Assíncrono)
 
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#bloco-22-introdu%C3%A7%C3%A3o-ao-desenvolvimento-web-com-nodejs)
