@@ -642,6 +642,12 @@
 - Exportando módulos
 - Importando módulos
 
+#### 3) [NPM](./NPM)
+- npm init
+- npm run
+- npm start & npm test
+- npm install
+
 ##
 
 </details>
