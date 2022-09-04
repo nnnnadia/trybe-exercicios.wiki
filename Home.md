@@ -637,6 +637,11 @@
 - O que é Node.js?
 - Mas por que usar Node.js?
 
+#### 2) [Módulos](./Módulos)
+- Sistema de módulos
+- Exportando módulos
+- Importando módulos
+
 ##
 
 </details>
