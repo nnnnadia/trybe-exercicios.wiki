@@ -108,7 +108,7 @@ moduleName.doSomething();
 
 ##
 
-#### [:arrow_left: O que é o Node.js e porquê usá lo](./O-que-é-o-Node.js-e-porquê-usá-lo) | [ :arrow_right:](./)
+#### [:arrow_left: O que é o Node.js e porquê usá lo](./O-que-é-o-Node.js-e-porquê-usá-lo) | [NPM :arrow_right:](./NPM)
 
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#bloco-22-introdu%C3%A7%C3%A3o-ao-desenvolvimento-web-com-nodejs)
