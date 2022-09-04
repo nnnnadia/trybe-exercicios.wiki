@@ -1,4 +1,4 @@
-#### tratando erros de forma síncrona
+#### Tratando erros de forma síncrona
 
 ~~~javascript
 const calcDivision = (num, div) => {
