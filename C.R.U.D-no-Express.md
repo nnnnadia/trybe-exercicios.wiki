@@ -29,10 +29,6 @@ app.post('/lista', (req, res) => {
 	res.status(201).json({ ultimoItem: novoItem })
 });
 ~~~
-> `?` é o indicador que vamos passar dados
-> `&`é o separador
-> `var1`, `var2` e `varN` são chaves identificadoras
-> `val1`, `val2` e `valN` são seus respectivos valores
 
 #### Editando um item
 
