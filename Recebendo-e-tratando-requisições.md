@@ -1,4 +1,4 @@
-#### parâmetros de rota
+#### Parâmetros de rota
 ~~~
 https://dominio.com/rota
 ~~~
@@ -12,7 +12,7 @@ https://dominio.com/rota/:parametro
 > `/:` é o indicador que vamos passar um dado para a rota
 > `parametro` é a chave identificadora (geralmente id)
 
-#### parâmetros de consulta
+#### Parâmetros de consulta
 ~~~
 /rota?var1=val1&var2=val2&varN=valN
 ~~~
