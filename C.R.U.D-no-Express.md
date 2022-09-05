@@ -1,6 +1,5 @@
 Tudo em `app.js`.
 
-#### Listando itens
 ~~~javascript
 const listaDeCompras = [
 	{
@@ -15,6 +14,8 @@ const listaDeCompras = [
 	},
 ];
 ~~~
+
+#### Listando itens
 
 ~~~javascript
 app.get('/lista', (req, res) => res.status(200).json({ listaDeCompras }));
