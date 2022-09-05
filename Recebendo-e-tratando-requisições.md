@@ -41,7 +41,7 @@ app.get('/', (req, res) => res.status(200).json({ message: 'Olá Mundo!' }));
 
 ##
 
-#### [:arrow_left: # Meu primeiro servidor Node.js](./Meu-primeiro-servidor-Node.js) | [ :arrow_right:](./)
+#### [:arrow_left: Meu primeiro servidor Node.js](./Meu-primeiro-servidor-Node.js) | [ :arrow_right:](./)
 
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#bloco-22-introdu%C3%A7%C3%A3o-ao-desenvolvimento-web-com-nodejs)
