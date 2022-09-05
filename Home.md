@@ -670,6 +670,18 @@
 #### 2) [Meu primeiro servidor Node.js](./Meu-primeiro-servidor-Node.js)
 - Criando o servidor
 
+#### 3) [Recebendo e tratando requisições](./Recebendo-e-tratando-requisições)
+- Parâmetros de rota
+- Parâmetros de consulta
+- body
+- Hello world
+
+#### 4) [C.R.U.D no Express](./C.R.U.D-no-Express)
+- Listando itens
+- Cadastrando novo item
+- Editando um item
+- Deletando um item
+
 ##
 
 </details>
