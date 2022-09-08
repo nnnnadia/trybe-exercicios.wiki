@@ -4,6 +4,7 @@ Vamos passar por 3 contratos e fazer ciclos TDD em cima deles.
 
 #### Definindo cenários de teste
 1. Começamos interpretando os requisitos e pensando nos comportamentos que vamos implementar e na estrutura do código.
+![primeiro contrato](https://github.com/nnnnadia/trybe-exercicios/blob/main/modulo3-back-end/bloco22-introducao-desenvolvimento-web-nodejs/dia22-3/cacao-trybe/img/contrato1.png)
 
 #### Escrevendo testes
 Antes de tudo um resumo de como instalar as ferramentas.
