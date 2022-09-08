@@ -35,6 +35,8 @@ npm install -D mocha@10.0.0 chai@4.3.6 chai-http@4.3.0
 
 2. Em cima destas ideias começamos a escrever os testes descrevendo quais cenários da nossa aplicação iremos verificar.
 3. Depois, escrevemos as respostas esperadas para cada cenário, também chamadas de **asserções**.
+
+- chocolates.test.js
 ~~~javascript
 const chai = require('chai');
 const chaiHttp = require('chai-http');
