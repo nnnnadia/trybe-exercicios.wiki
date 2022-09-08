@@ -3,7 +3,7 @@ São as regras de entrada e saída de dados da API, essas regras são padrões d
 Vamos passar por 3 contratos e fazer ciclos TDD em cima deles.
 
 #### Definindo cenários de teste
-1. Começamos interpretando os requisitos e pensando nos comportamentos que vamos implementar e na estrutura do código.
+1. Começamos interpretando os requisitos e pensando nos comportamentos que vamos implementar e na estrutura do código.<br/>
 ![primeiro contrato](https://github.com/nnnnadia/trybe-exercicios/blob/main/modulo3-back-end/bloco22-introducao-desenvolvimento-web-nodejs/dia22-3/cacao-trybe/img/contrato1.png)
 
 #### Escrevendo testes
