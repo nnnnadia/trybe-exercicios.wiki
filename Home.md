@@ -687,7 +687,7 @@
 </details>
 
 <details>
-<summary> 22.2: Node.js: API REST com Express </summary>
+<summary> 22.3: Node.js: Testes de Integração </summary>
 
 ##
 
