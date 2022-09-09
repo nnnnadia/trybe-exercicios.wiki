@@ -91,6 +91,6 @@ const mockFile = JSON.stringify({
 
 ##
 
-#### [:arrow_left: Desenvolvimento Orientado a Testes (TDD)](./Desenvolvimento-Orientado-a-Testes-(TDD)) | [ :arrow_right:](./)
+#### [:arrow_left: Desenvolvimento Orientado a Testes (TDD)](./Desenvolvimento-Orientado-a-Testes-(TDD)) | [Finalizando a API :arrow_right:](./Finalizando-a-API)
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#bloco-22-introdu%C3%A7%C3%A3o-ao-desenvolvimento-web-com-nodejs)
