@@ -697,6 +697,15 @@
 - Escrevendo testes
 - Implementação do código
 
+#### 2) [Dublês de Teste](./Dublês-de-Teste)
+- Refatorando o código do 1º contrato
+
+#### 3) [Finalizando a API](./Finalizando-a-API)
+- Demais cenários
+- Escrevendo testes
+- Código
+- Testando
+
 ##
 
 </details>
