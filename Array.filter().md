@@ -1,7 +1,7 @@
 ## Array.filter()
 
 ### Sintaxe
-De acordo com a documentação do MDN [:page_facing_up:](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Array/filter):point_left::
+De acordo com a documentação do MDN [:page_facing_up:](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Array/filter):point_left:
 > ~~~javascript
 > arr.filter(callback[, thisArg]);
 > ~~~
