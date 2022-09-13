@@ -58,6 +58,6 @@ app.delete('/lista/:id', (req, res) => {
 
 ##
 
-#### [:arrow_left: Recebendo e tratando requisições](./Recebendo-e-tratando-requisições) | [ :arrow_right:](./)
+#### [:arrow_left: Recebendo e tratando requisições](./Recebendo-e-tratando-requisições) | [Introdução à arquitetura REST :arrow_right:](./Introdução-à-arquitetura-REST)
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#bloco-22-introdu%C3%A7%C3%A3o-ao-desenvolvimento-web-com-nodejs)
