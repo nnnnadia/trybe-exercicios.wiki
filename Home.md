@@ -693,6 +693,10 @@
 - Editando um item
 - Deletando um item
 
+#### 5) [Introdução à arquitetura REST](./Introdução-à-arquitetura-REST)
+- Contexto
+- As 6 restrições para ser RESTful
+
 ##
 
 </details>
