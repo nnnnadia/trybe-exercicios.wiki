@@ -626,6 +626,17 @@
 
 </details>
 
+<details>
+<summary> 20.3: Filtrando dados de forma específica </summary>
+
+##
+
+#### 1) [Filtrando dados de forma específica](./Filtrando-dados-de-forma-espec%C3%ADfica)
+
+##
+
+</details>
+
 #### Bloco 22: Introdução ao desenvolvimento Web com Node.js
 
 <details>
