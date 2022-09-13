@@ -37,4 +37,4 @@ SELECT * FROM table ORDER BY column1 ASC, column2 DESC;
 
 ##
 
-#### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#desenvolvimento-back-end-white_check_mark)
+#### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#bloco-20-introdu%C3%A7%C3%A3o-%C3%A0-sql)
