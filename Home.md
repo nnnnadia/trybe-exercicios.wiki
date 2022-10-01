@@ -509,10 +509,10 @@
 
 ## Desenvolvimento Back-End :white_check_mark:
 
-#### Bloco 19: Docker: Utilizando Containers
+#### Seção 1: Docker: Utilizando Containers
 
 <details>
-<summary> 19.1: Utilizando Containers </summary>
+<summary> 1.1: Utilizando Containers </summary>
 
 ##
 
@@ -546,7 +546,7 @@
 </details>
 
 <details>
-<summary> 19.2: Manipulando Imagens </summary>
+<summary> 1.2: Manipulando Imagens </summary>
 
 ##
 
@@ -582,8 +582,7 @@
 
 </details>
 
-- [ ] 19:3: _Orquestrando Containers com Docker Compose_
-- [ ] 19.4: _Projeto - Docker To Do List_
+- [ ] 1:3: _Orquestrando Containers com Docker Compose_
 
 #### Bloco 20: Introdução à SQL
 
