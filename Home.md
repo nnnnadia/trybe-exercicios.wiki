@@ -663,6 +663,10 @@
 - A mesma função com Promise
 - async/await
 
+
+#### 5) [Leitura e Escrita de Arquivos](./Leitura-e-Escrita-de-Arquivos)
+- fs.promises
+
 ##
 
 </details>
