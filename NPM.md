@@ -67,11 +67,8 @@ npm install
 
 > baixa e instala todos os pacotes listados nos objetos de `dependencies` e `devDependencies` do `package.json`
 
-
-
 ##
 
 #### [:arrow_left: Módulos](./Módulos) | [Fluxo Assíncrono :arrow_right:](./Fluxo-Assíncrono)
-
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#bloco-22-introdu%C3%A7%C3%A3o-ao-desenvolvimento-web-com-nodejs)
