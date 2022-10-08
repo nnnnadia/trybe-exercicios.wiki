@@ -9,8 +9,8 @@ const calcDivision = (num, div) => {
 
 try {
 	console.log('resultado: ' + calcDivision(2, 1));
-} catch(erro) {
-	console.log('erro: ' + e.message);
+} catch(err) {
+	console.log('erro: ' + err.message);
 }
 ~~~
 
