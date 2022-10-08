@@ -16,4 +16,4 @@ Ele é baseado na _engine_ do Google Chrome, o V8, mas os dois possuem diferenç
 
 #### [Módulos :arrow_right:](./Módulos)
 
-#### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#bloco-22-introdu%C3%A7%C3%A3o-ao-desenvolvimento-web-com-nodejs)
+#### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#se%C3%A7%C3%A3o-4-introdu%C3%A7%C3%A3o-ao-desenvolvimento-web-com-nodejs)
