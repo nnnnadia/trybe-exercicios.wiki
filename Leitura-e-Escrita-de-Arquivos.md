@@ -1,3 +1,5 @@
+### fs.promises
+
 Existem outros módulos de leitura e escrita no `fs`, mas os mais performáticos e legíveis são o `fs.promises.readFile` e o `fs.promises.writeFile`
 ~~~javascript
 const fs = require('fs').promises;
