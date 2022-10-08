@@ -3,7 +3,7 @@
 Um módulo é uma ou mais funcionalidades isoladas em um arquivo.
 
 ##### Módulos internos
-Ou _core_estão inclusos no Node.js quando o instalamos. Por exemplo:
+Ou _core_ estão inclusos no Node.js quando o instalamos. Por exemplo:
 - [`fs`](https://nodejs.org/api/fs.html): interação com sistema de arquivos.
 - [`url`](https://nodejs.org/api/url.html): lê e manipula URLs.
 - [`util`](https://nodejs.org/api/util.html): ferramentas e funcionalidades úteis para programadores.
