@@ -22,3 +22,9 @@ const writeJsonFile = async (data) => {
   }
 };
 ~~~
+
+##
+
+#### [:arrow_left: Fluxo Assíncrono](./Fluxo-Assíncrono)
+
+#### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#bloco-22-introdu%C3%A7%C3%A3o-ao-desenvolvimento-web-com-nodejs)
