@@ -636,10 +636,10 @@
 
 </details>
 
-#### Bloco 22: Introdução ao desenvolvimento Web com Node.js
+#### Seção 4: Introdução ao desenvolvimento Web com Node.js
 
 <details>
-<summary> 22.1: Node.js: Runtime Assíncrono </summary>
+<summary> 4.1: Node.js: Runtime Assíncrono </summary>
 
 ##
 
@@ -672,7 +672,7 @@
 </details>
 
 <details>
-<summary> 22.2: Node.js: API REST com Express </summary>
+<summary> 4.2: Node.js: API REST com Express </summary>
 
 ##
 
@@ -705,7 +705,7 @@
 </details>
 
 <details>
-<summary> 22.3: Node.js: Testes de Integração </summary>
+<summary> 4.3: Node.js: Testes de Integração </summary>
 
 ##
 
