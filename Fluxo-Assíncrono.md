@@ -47,7 +47,7 @@ tryToDiv();
 
 ##
 
-#### [:arrow_left: NPM](./NPM) | [ :arrow_right:](./)
+#### [:arrow_left: NPM](./NPM) | [Leitura e Escrita de Arquivos :arrow_right:](./Leitura-e-Escrita-de-Arquivos)
 
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#bloco-22-introdu%C3%A7%C3%A3o-ao-desenvolvimento-web-com-nodejs)
