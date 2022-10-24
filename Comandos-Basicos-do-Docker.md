@@ -24,6 +24,7 @@ $ docker container ls -a
 # a flag -f remove containers em execução
 
 $ docker container rm beautiful_nadia
+$ docker container rm $(docker container ls -aq) --force # remove todos os containeres
 ~~~
 
 #### Listando imagens
