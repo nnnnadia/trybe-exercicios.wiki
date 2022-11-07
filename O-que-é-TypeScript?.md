@@ -15,6 +15,6 @@ No caso do TypeScript o TSC (_TypeScript Compiler_) é responsável por traduzir
 
 ##
 
-#### [:arrow_left: ](./)
+#### [:arrow_left: Tipagem (dicas de tipo)](./Tipagem-(dicas-de-tipo))
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#se%C3%A7%C3%A3o-8-introdu%C3%A7%C3%A3o-ao-typescript)
