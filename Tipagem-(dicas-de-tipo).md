@@ -20,6 +20,6 @@ O grande recurso do **TypeScript** é o sistema de tipos. Antes de entender como
 
 ##
 
-#### [:arrow_left: O que é TypeScript?](./O-que-é-TypeScript%3F) | [TSC - TypeScript Compiler](./TSC---TypeScript-Compiler)
+#### [:arrow_left: O que é TypeScript?](./O-que-é-TypeScript%3F) | [TSC - TypeScript Compiler ➡️](./TSC---TypeScript-Compiler)
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#se%C3%A7%C3%A3o-8-introdu%C3%A7%C3%A3o-ao-typescript)
