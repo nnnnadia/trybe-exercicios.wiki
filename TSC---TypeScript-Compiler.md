@@ -19,6 +19,8 @@ Agora com os arquivos `.ts` traduzidos para `.js` basta rodar o arquivo com o `n
 node nomeDoArquivo.js
 ~~~
 
+**Obs:** A melhor prática para o uso do TypeScript é instalá-lo como uma devDependency através do `npm i -D typescript`, isso garante que todas as pessoas que forem compilar o projeto estarão usando a mesma versão.
+
 ##
 
 #### [:arrow_left: Tipagem (dicas de tipo)](./Tipagem-(dicas-de-tipo)) | [ :arrow_right:](./)
