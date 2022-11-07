@@ -739,8 +739,11 @@
 - Introdução
 - Diferença entre Compilador e Transpilador
 
-#### 2) [](./)
-- 
+#### 2) [Tipagem (dicas de tipo)](./Tipagem-(dicas-de-tipo))
+- Tipagem Estática
+- Tipagem Dinâmica
+- Tipagem Forte
+- Tipagem Fraca
 
 ##
 
