@@ -728,4 +728,22 @@
 
 </details>
 
+#### Seção 8: Introdução ao TypeScript
+
+<details>
+<summary> 8.1: Introdução ao TypeScript </summary>
+
+##
+
+#### 1) [O que é TypeScript?](./Desenvolvimento-Orientado-a-Testes-(TDD))
+- Introdução
+- Diferença entre Compilador e Transpilador
+
+#### 2) [](./)
+- 
+
+##
+
+</details>
+
 ## Ciência da Computação :hourglass_flowing_sand:
