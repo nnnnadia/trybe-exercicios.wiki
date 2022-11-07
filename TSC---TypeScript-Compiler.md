@@ -23,6 +23,6 @@ node nomeDoArquivo.js
 
 ##
 
-#### [:arrow_left: Tipagem (dicas de tipo)](./Tipagem-(dicas-de-tipo)) | [ :arrow_right:](./)
+#### [:arrow_left: Tipagem (dicas de tipo)](./Tipagem-(dicas-de-tipo)) | [Introdução ao TSConfig :arrow_right:](./Introdução-ao-TSConfig)
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#se%C3%A7%C3%A3o-8-introdu%C3%A7%C3%A3o-ao-typescript)
