@@ -45,6 +45,6 @@ npx tsc --init
 
 ##
 
-#### [:arrow_left: TSC - TypeScript Compiler](./TSC---TypeScript-Compiler) | [ :arrow_right:](./)
+#### [:arrow_left: TSC - TypeScript Compiler](./TSC---TypeScript-Compiler) | [Tipos e Subtipos :arrow_right:](./Tipos-e-Subtipos)
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#se%C3%A7%C3%A3o-8-introdu%C3%A7%C3%A3o-ao-typescript)
