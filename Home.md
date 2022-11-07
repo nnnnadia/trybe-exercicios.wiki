@@ -749,6 +749,9 @@
 - Como instalar
 - Executando
 
+#### 4) [Introdução ao TSConfig](./Introdução-ao-TSConfig)
+- Criando o arquivo
+
 ##
 
 </details>
