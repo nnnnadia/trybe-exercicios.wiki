@@ -752,6 +752,9 @@
 #### 4) [Introdução ao TSConfig](./Introdução-ao-TSConfig)
 - Criando o arquivo
 
+#### 5) [Tipos e Subtipos](./Tipos-e-Subtipos)
+- Tipos Primitivos
+
 ##
 
 </details>
