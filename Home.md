@@ -745,6 +745,10 @@
 - Tipagem Forte
 - Tipagem Fraca
 
+#### 3) [TSC - TypeScript Compiler](./TSC---TypeScript-Compiler)
+- Como instalar
+- Executando
+
 ##
 
 </details>
