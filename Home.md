@@ -735,7 +735,7 @@
 
 ##
 
-#### 1) [O que é TypeScript?](./Desenvolvimento-Orientado-a-Testes-(TDD))
+#### 1) [O que é TypeScript?](./O-que-é-TypeScript%3F)
 - Introdução
 - Diferença entre Compilador e Transpilador
 
