@@ -759,4 +759,16 @@
 
 </details>
 
+<details>
+<summary> 8.2: Tipagem Estática e _Generics_ </summary>
+
+##
+
+#### 1) [](./)
+- 
+
+##
+
+</details>
+
 ## Ciência da Computação :hourglass_flowing_sand:
