@@ -768,6 +768,10 @@
 - Arrays
 - Tuplas
 
+#### 2) [Type Aliases](./Type-Aliases)
+- Ou apelidos de tipos
+- Type Unions
+
 ##
 
 </details>
