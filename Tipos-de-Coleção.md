@@ -14,6 +14,6 @@ let fullName: [string, string] = ['Jane', 'Doe'];
 
 ##
 
-#### [:arrow_left: ](./) | [ :arrow_right:](./)
+#### [Type Aliases :arrow_right:](./Type-Aliases)
 
 #### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#se%C3%A7%C3%A3o-8-introdu%C3%A7%C3%A3o-ao-typescript)
