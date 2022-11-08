@@ -764,8 +764,9 @@
 
 ##
 
-#### 1) [](./)
-- 
+#### 1) [Tipos de Coleção](./Tipos-de-Coleção)
+- Arrays
+- Tuplas
 
 ##
 
