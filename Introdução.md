@@ -13,3 +13,9 @@ Encapsulamento -> Faz com que alguns atributos só possam ser acessados e/ou mod
 Herança -> Permite que classes filhas, que herdam métodos e atributos de outra classe (super classe), sejam criadas.
 
 Polimorfismo -> Permite que coisas diferentes aconteçam ao chamarmos objetos de classes filhas distintas de uma mesma super classe.
+
+##
+
+#### [Sintaxe de Encapsulamento ➡️](./Sintaxe-de-Encapsulamento)
+
+#### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#se%C3%A7%C3%A3o-9-programa%C3%A7%C3%A3o-orientada-a-objetos-poo-e-solid)
