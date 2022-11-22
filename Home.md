@@ -779,7 +779,7 @@
 #### Seção 9: Programação Orientada a Objetos (POO) e SOLID
 
 <details>
-<summary> 8.1: Introdução à Orientação a Objetos </summary>
+<summary> 9.1: Introdução à Orientação a Objetos </summary>
 
 ##
 
