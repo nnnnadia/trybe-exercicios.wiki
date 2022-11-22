@@ -27,3 +27,9 @@ const parrot = new Bird('Papagaio', new Date(Date.parse('Aug 16, 2015')));
 console.log(parrot.age);  // 7
 parrot.fly();  // Papagaio está voando!
 ~~~
+
+##
+
+#### [:arrow_left: Sintaxe de Herança](./Sintaxe-de-Herança) | [ :arrow_right:](./)
+
+#### [:rocket: Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#se%C3%A7%C3%A3o-9-programa%C3%A7%C3%A3o-orientada-a-objetos-poo-e-solid)
