@@ -19,12 +19,6 @@ const e1 = new Employee('Ronald');
 console.log(Employee.employees);  // 1
 const e2 = new Employee('Cíntia');
 console.log(Employee.employees);  // 2
-/*
-Saída:
-0
-1
-2
-*/
 ~~~
 
 ##
