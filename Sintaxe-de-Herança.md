@@ -1,3 +1,5 @@
+### Básico
+
 Observe como podemos herdar métodos da Superclasse e criar novos na Subclasse
 
 ~~~typescript
@@ -14,6 +16,9 @@ class Mammal extends Animal {
   walk() {
     console.log(`${this.name} está andando!`);
   }
+  //  showBirthDate() {
+  //    console.log(this.birthDate); // ERRO! birthDate é privado e não é visível pra subclasse Bird.
+  //  }
 }
 
 const main = (animal: Animal) => {
