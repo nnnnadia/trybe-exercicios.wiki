@@ -1,4 +1,31 @@
+~~~typescript
+class Person {
+  constructor(
+    private name: string, // default public
+    private _weight: number,
+    private _age: number,
+    readonly height: number,
+  ) { }
 
+  getWeight() {  // access through personObject.getWeight()
+    return this._weight;
+  }
+
+  get age() {  // access through personObject.age
+    return this._age;
+  }
+
+  set age(newValue: number) {
+    if (newValue >= 0 && newValue < 200) {
+      this_age = newValue;
+    }
+  }
+
+  birthday() {
+    this._age += 1;
+  }
+}
+~~~
 
 ##
 
