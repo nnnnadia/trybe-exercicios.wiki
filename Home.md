@@ -788,6 +788,22 @@
 - Pilares da POO
 
 #### 2) [Sintaxe de Encapsulamento](./Sintaxe-de-Encapsulamento)
+
+##
+
+</details>
+
+<details>
+<summary> 9.2: Heranças e Interfaces </summary>
+
+##
+
+#### 1) [Sintaxe de Herança](./Sintaxe-de-Herança)
+- Básico
+- Protected
+- Super
+
+#### 2) [](./)
 - 
 
 ##
