@@ -26,3 +26,30 @@ const tiger = new Mammal('Tigre', new Date(Date.parse('May 07, 2020'));
 main(tiger);  // 2
 tiger.walk();  // Tigre está andando!
 ~~~
+
+### Protected
+~~~typescript
+class Animal {
+  constructor(protected birthDate: Date) { } // Protected: classe filha pode ler e escrever, mas acessos externos não
+}
+
+class Bird extends Animal {
+  showBirthDate() {
+    console.log(this.birthDate); // Okay!
+  }
+}
+~~~
+
+### Super
+
+~~~typescript
+class Animal {
+  constructor(protected birthDate: Date) { }
+}
+
+class Bird extends Animal {
+  constructor(public name: string) {
+    super(new Date());
+  }
+}
+~~~
