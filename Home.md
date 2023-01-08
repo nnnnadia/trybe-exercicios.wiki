@@ -516,7 +516,7 @@
 
 ##
 
-#### 1) [Instalação do Docker](./Instalacao-do-docker)
+#### 1) [Instalação do Docker](./wiki/Instalacao-do-docker)
 
 #### 2) [Conceitos iniciais do Docker](./conceitos-iniciais-do-docker)
 - Arquitetura Docker
