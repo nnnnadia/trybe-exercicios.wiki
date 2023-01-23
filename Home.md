@@ -832,12 +832,21 @@
 ##
 
 #### 1) [Insert](./Insert)
+- db.collection.insertOne()
+- db.collection.insertMany()
 
 #### 2) [Método find()](./Método-find())
+- db.collection.find()
+- db.collection.findOne()
+- db.collection.count()
 
 #### 3) [Tipos e Comparações](./Tipos-e-Comparações)
+- Operadores de comparação
 
 #### 4) [Limitando o número de documentos retornados](./Limitando-o-número-de-documentos-retornados)
+- cursor.limit()
+- cursor.pretty()
+- cursor.skip()
 
 ##
 
