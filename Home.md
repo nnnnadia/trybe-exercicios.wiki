@@ -837,7 +837,9 @@
 
 #### 3) [Tipos e Comparações](./Tipos-e-Comparações)
 
-#### 4) [](./)
+#### 4) [Limitando o número de documentos retornados](./Limitando-o-número-de-documentos-retornados)
+
+#### 5) [](./)
 
 ##
 
