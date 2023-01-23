@@ -835,7 +835,9 @@
 
 #### 2) [Método find()](./Método-find())
 
-#### 3) [](./)
+#### 3) [Tipos e Comparações](./Tipos-e-Comparações)
+
+#### 4) [](./)
 
 ##
 
