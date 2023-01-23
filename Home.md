@@ -870,6 +870,11 @@
 - Operadores lógicos
 
 #### 3) [Método sort()](./Método-sort())
+- coursor.sort()
+
+#### 4) [Removendo documentos](./Removendo-documentos)
+- db.collection.deleteOne()
+- db.collection.deleteMany()
 
 ##
 
