@@ -7,6 +7,6 @@ cursor.sort(sort)
 
 ##
 
-#### [:arrow_left: Operadores lógicos](./Operadores lógicos) | [ Removendo documentos :arrow_right:](./Removendo-documentos)
+#### [:arrow_left: Operadores lógicos](./Operadores-lógicos) | [ Removendo documentos :arrow_right:](./Removendo-documentos)
 
 #### [🚀 Voltar](https://github.com/nnnnadia/trybe-exercicios/wiki#se%C3%A7%C3%A3o-11-introdu%C3%A7%C3%A3o-ao-mongodb)
