@@ -839,7 +839,17 @@
 
 #### 4) [Limitando o número de documentos retornados](./Limitando-o-número-de-documentos-retornados)
 
-#### 5) [(extra) Ordenando cursores](./(extra)-Ordenando-cursores)
+##
+
+</details>
+
+
+<details>
+<summary> 11.2: Filter Operators </summary>
+
+##
+
+#### 1) [](./)
 
 ##
 
