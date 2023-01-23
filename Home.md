@@ -831,19 +831,24 @@
 
 ##
 
-#### 1) [Insert](./Insert)
+#### 1) [Utilizando MongoDB com Docker](./Utilizando-MongoDB-com-Docker)
+- Download
+- Instânciando
+- Utilizando via CLI
+
+#### 2) [Insert](./Insert)
 - db.collection.insertOne()
 - db.collection.insertMany()
 
-#### 2) [Método find()](./Método-find())
+#### 3) [Método find()](./Método-find())
 - db.collection.find()
 - db.collection.findOne()
 - db.collection.count()
 
-#### 3) [Tipos e Comparações](./Tipos-e-Comparações)
+#### 4) [Tipos e Comparações](./Tipos-e-Comparações)
 - Operadores de comparação
 
-#### 4) [Limitando o número de documentos retornados](./Limitando-o-número-de-documentos-retornados)
+#### 5) [Limitando o número de documentos retornados](./Limitando-o-número-de-documentos-retornados)
 - cursor.limit()
 - cursor.pretty()
 - cursor.skip()
