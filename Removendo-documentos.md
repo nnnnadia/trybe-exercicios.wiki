@@ -1,22 +1,28 @@
-### db.collection.find()
+### db.collection.deleteOne()
 
-De acordo com a documentação do MongoDB [:page_facing_up:](https://www.mongodb.com/docs/manual/reference/method/db.collection.find/):point_left:
+De acordo com a documentação do MongoDB [:page_facing_up:](https://www.mongodb.com/docs/manual/reference/method/db.collection.deleteOne/):point_left:
 ~~~javascript
-db.collection.find(query, projection, options)
+db.collection.deleteOne(
+   <filter>,
+   {
+      writeConcern: <document>,
+      collation: <document>,
+      hint: <document|string>        // Available starting in MongoDB 4.4
+   }
+)
 ~~~
 
-### db.collection.findOne()
+### db.collection.deleteMany()
 
-De acordo com a documentação do MongoDB [:page_facing_up:](https://www.mongodb.com/docs/manual/reference/method/db.collection.findOne/):point_left:
+De acordo com a documentação do MongoDB [:page_facing_up:](https://www.mongodb.com/docs/manual/reference/method/db.collection.deleteMany/):point_left:
 ~~~javascript
-db.collection.findOne(query, projection, options)
-~~~
-
-### db.collection.count()
-
-De acordo com a documentação do MongoDB [:page_facing_up:](https://www.mongodb.com/docs/manual/reference/method/db.collection.count/):point_left:
-~~~javascript
-db.collection.count(query, options)
+db.collection.deleteMany(
+   <filter>,
+   {
+      writeConcern: <document>,
+      collation: <document>
+   }
+)
 ~~~
 
 ##
