@@ -1,6 +1,4 @@
-#### Utilizando MongoDB com Docker
-
-##### Download
+#### Download
 
 Primeiro, vamos obter a imagem do Mongo
 
@@ -8,7 +6,7 @@ Primeiro, vamos obter a imagem do Mongo
 docker pull mongo:4
 ~~~
 
-##### Instânciando
+#### Instânciando
 
 Para iniciar uma instância do Mongo Server
 
@@ -22,7 +20,7 @@ Para acessar o container de um outro software, por exemplo, mapeie a porta 27017
 docker run --name <nome-do-container> -d -p 27017:27017 mongo:4
 ~~~
 
-##### Utilizando via CLI
+#### Utilizando via CLI
 
 Basta executar o `mongo` ou `mongosh` no container
 
