@@ -880,4 +880,25 @@
 
 </details>
 
+<details>
+<summary> 11.3: Operadores de consulta </summary>
+
+##
+
+#### 1) [Operador $all](./Operador-$all)
+
+#### 2) [Operador $elemMatch](./Operador-$elemMatch)
+
+#### 3) [Operador $size](./Operador-$size)
+
+#### 4) [Operador $expr](./Operador-$expr)
+
+#### 5) [Operador $regex](./Operador-$regex)
+
+#### 6) [Operador $mod](./Operador-$mod)
+
+##
+
+</details>
+
 ## Ciência da Computação :hourglass_flowing_sand:
