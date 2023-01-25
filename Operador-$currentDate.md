@@ -1,4 +1,9 @@
+### $currentDate
 
+De acordo com a documentação do MongoDB [:page_facing_up:](https://www.mongodb.com/docs/manual/reference/operator/update/currentDate/):point_left:
+~~~javascript
+{ $currentDate: { <field1>: <typeSpecification1>, ... } }
+~~~
 
 ##
 
