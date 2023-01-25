@@ -1,4 +1,9 @@
+### $mul
 
+De acordo com a documentação do MongoDB [:page_facing_up:](https://www.mongodb.com/docs/manual/reference/operator/update/mul/):point_left:
+~~~javascript
+{ $mul: { <field1>: <number1>, ... } }
+~~~
 
 ##
 
