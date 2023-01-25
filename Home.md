@@ -901,4 +901,31 @@
 
 </details>
 
+<details>
+<summary> 11.4: Updates Simples </summary>
+
+##
+
+#### 1) [Método Update](./Método-Update)
+- db.collection.updateOne()
+- db.collection.updateMany()
+
+#### 2) [Operador $set](./Operador-$set)
+
+#### 3) [Operador $mul](./Operador-$mul)
+
+#### 4) [Operador $inc](./Operador-$inc)
+
+#### 5) [Operador $min e $max](./Operador-$min-e-$max)
+
+#### 6) [Operador $currentDate](./Operador-$currentDate)
+
+#### 7) [Operador $rename](./Operador-$rename)
+
+#### 8) [Operador $unset](./Operador-$unset)
+
+##
+
+</details>
+
 ## Ciência da Computação :hourglass_flowing_sand:
