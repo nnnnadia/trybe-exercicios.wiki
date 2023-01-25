@@ -924,6 +924,25 @@
 
 ##
 
+<details>
+<summary> 11.5: Updates Complexos - Arrays </summary>
+
+##
+
+#### 0) [Array Update Operators](./Array-Update-Operators)
+
+#### 1) [Operador $push](./Operador-$push)
+
+#### 2) [Operador $pop](./Operador-$pop)
+
+#### 3) [Operador $pull](./Operador-$pull)
+
+#### 4) [Operador $addToSet](./Operador-$addToSet)
+
+##
+
+</details>
+
 </details>
 
 ## Ciência da Computação :hourglass_flowing_sand:
