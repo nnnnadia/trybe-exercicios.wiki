@@ -1,4 +1,9 @@
+### $rename
 
+De acordo com a documentação do MongoDB [:page_facing_up:](https://www.mongodb.com/docs/manual/reference/operator/update/rename/):point_left:
+~~~javascript
+{$rename: { <field1>: <newName1>, <field2>: <newName2>, ... } }
+~~~
 
 ##
 
