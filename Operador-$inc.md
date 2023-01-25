@@ -1,4 +1,9 @@
+### $inc
 
+De acordo com a documentação do MongoDB [:page_facing_up:](https://www.mongodb.com/docs/manual/reference/operator/update/inc/):point_left:
+~~~javascript
+{ $inc: { <field1>: <amount1>, <field2>: <amount2>, ... } }
+~~~
 
 ##
 
