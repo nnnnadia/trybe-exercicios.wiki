@@ -1,4 +1,9 @@
+### $set
 
+De acordo com a documentação do MongoDB [:page_facing_up:](https://www.mongodb.com/docs/manual/reference/operator/update/set/):point_left:
+~~~javascript
+{ $set: { <field1>: <value1>, ... } }
+~~~
 
 ##
 
