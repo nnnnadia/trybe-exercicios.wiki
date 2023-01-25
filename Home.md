@@ -864,10 +864,8 @@
 ##
 
 #### 1) [Operador $exists](./Operador-$exists)
-- $exists
 
 #### 2) [Operadores lógicos](./Operadores-lógicos)
-- Operadores lógicos
 
 #### 3) [Método sort()](./Método-sort())
 - coursor.sort()
