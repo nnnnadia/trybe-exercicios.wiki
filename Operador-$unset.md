@@ -1,4 +1,9 @@
+### $exists
 
+De acordo com a documentação do MongoDB [:page_facing_up:](https://www.mongodb.com/docs/manual/reference/operator/update/unset/):point_left:
+~~~javascript
+{ $unset: { <field1>: "", ... } }
+~~~
 
 ##
 
