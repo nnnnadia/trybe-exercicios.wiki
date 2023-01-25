@@ -924,6 +924,8 @@
 
 ##
 
+</details>
+
 <details>
 <summary> 11.5: Updates Complexos - Arrays </summary>
 
@@ -940,8 +942,6 @@
 #### 4) [Operador $addToSet](./Operador-$addToSet)
 
 ##
-
-</details>
 
 </details>
 
